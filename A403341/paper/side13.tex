@@ -1,0 +1,241 @@
+\input{style}
+\begin{document}
+\input{shared}
+\thispagestyle{first}
+{\sffamily\bfseries\small\color{teal} DISCRETE GEOMETRY\quad / \quad OEIS A403341\hfill COMPUTATIONAL PREPRINT}
+
+\vspace{6pt}
+{\fontsize{25}{29}\selectfont\bfseries\color{ink}The side-13 Sophie Taeuber-Arp number\par}
+{\color{muted}\href{\repo}{wxhbjsdfz-cell/sophie-taeuber-arp}\quad\textbar\quad \typesetdate\quad\textbar\quad AI-assisted computation}
+\thinrule
+\itemhead{Abstract.}
+How close in area can the pieces of a regular lattice hexagon be if each piece is convex and no two have the same shape? We compute the missing side-13 value in the table of Roldán \cite{R,OEIS}. We give two explicit partitions, an exhaustive exclusion using corner sectors, and cross-checks using rows of unit triangles. We also enumerate the optimal partitions at sides 8 through 12 and derive formulas for the size of the search space at every side length.
+
+\parahead{The problem and result}
+Let \(H_n\) be the regular hexagon of integer side \(n\) on the unit triangular lattice. An admissible partition consists of at least two convex unions of unit triangles with disjoint interiors and union \(H_n\). Two pieces may share boundary segments. Every pair must be noncongruent, with reflections allowed in the congruence test. Write \(|P|\) for the number of unit triangles in a piece. With Roldán's convention,
+\[
+ \defect(\mathcal P)=\max_{P\in\mathcal P}|P|-\min_{P\in\mathcal P}|P|,
+ \qquad \STA(n)=\min_{\mathcal P}\defect(\mathcal P).
+\]
+\itemhead{Theorem 1 (computer-assisted).}
+\(\STA(13)=\answer\). Among partitions with at most 13 pieces and defect at most 5 there are exactly two up to symmetries of the hexagon. Each uses 13 pieces and has defect 5.
+
+\plate
+\captiontext{Figure 1.}{The two 13-piece partitions, drawn directly from Table 1. Letters identify the pieces. Numbers count unit triangles. The red segment changes from \(y=-5\) in (a) to \(x+y=5\) in (b). The other eleven pieces remain fixed.}
+
+The \(6\cdot13^2=1\,014\) cells are partitioned into pieces of areas
+\[
+ 75,\ 75,\ 76,\ 76,\ 77,\ 78,\ 79,\ 79,\ 79,\ 80,\ 80,\ 80,\ 80.
+\]
+Roldán gives the exact values through side 12 and reports an unfinished search at 13 \cite[§9]{R}. Our result concerns this finite value. The uniform boundedness question in \cite[Question 10.2]{R} remains separate.
+
+\pagehead{1}{Coordinates and the upper certificate}
+Take basis vectors \((1,0)\) and \((1/2,\sqrt3/2)\) in the Euclidean plane. In these axial coordinates the six unit directions \(d_j\), in counterclockwise order, are
+\[
+ (1,0),\ (0,1),\ (-1,1),\ (-1,0),\ (0,-1),\ (1,-1).
+\]
+Use subscripts modulo 6. Define \(f(x,y)=(x,x+y,y,-x,-x-y,-y)\).
+A support vector \(h\) describes the closed polygon \(P(h)=\{z:f_i(z)\le h_i\ \forall i\}\). Use the actual maxima for the supports. In particular \(H_n=P(n,n,n,n,n,n)\). Every convex polyiamond has this representation: its boundary edges follow lattice directions, so its supporting lines have exactly these possible normals and integer offsets.
+
+\itemhead{Shape coordinates.}
+Translate the lower left corner of the bounding parallelogram to the origin. With
+\[
+ w=h_0+h_3,\quad b=h_2+h_5,\quad p=h_3+h_5-h_4,\quad q=h_0+h_2-h_1,
+\]
+the piece becomes \(0\le x\le w,\ 0\le y\le b,\ p\le x+y\le w+b-q\).
+Tightness gives \(0\le p,q\le\min(w,b)\). Cutting off two triangles yields the area and the directed side lengths starting at \((p,0)\),
+\[
+ A=2wb-p^2-q^2,\qquad e=(w-p,b-q,q,w-q,b-p,p).
+\]
+Allow zero side lengths. A plane isometry between pieces must take a lattice edge direction to one of the six directions. The induced action on \(e\) is a cyclic shift, possibly after reversal. Conversely these operations, with translation, give congruent pieces. Thus this test includes all Euclidean congruences \cite[§2.1]{R}.
+
+\tiletable
+\captiontext{Table 1.}{Use A through M for Figure 1(a). Replace E and F by \(\mathrm E'\) and \(\mathrm F'\) for Figure 1(b). All support vectors are in the fixed, centered coordinate system.}
+
+\itemhead{Direct checks.}
+All entries lie in the board. Within each list no two equal-area rows have equivalent side tuples. Two pieces \(h,k\) have disjoint interiors exactly when \(h_i+k_{i+3}\le0\) for some \(i\) (Section 3). The 78 pairs in each list pass this test. The areas sum to \(1\,014\), so the closed pieces cover the board. Section 8 gives two direct cell checks.
+
+\pagehead{2}{Reducing the lower bound to finitely many searches}
+\itemhead{Which shapes fit?}
+Put \(t=w+b-p-q\). A positive-area shape fits in \(H_n\) precisely when
+\[
+ w,b,t\le2n,\qquad w+b-\min(p,q)\le3n. \tag{1}
+\]
+Indeed, translate the board into \([0,2n]^2\) with \(n\le x+y\le3n\). The lower left corner \((X,Y)\) of the bounding box must have \(0\le X\le2n-w\) and \(0\le Y\le2n-b\). All integer sums in \([0,4n-w-b]\) occur. This interval must meet \([n-p,3n-w-b+q]\). The nonemptiness and intersection conditions give exactly (1). Lattice symmetries preserve the board, so one orientation suffices for the fit test.
+
+Let \(\capn(k)\) count the congruence classes of positive area \(k\) fitting the board, omitting the whole board. Enumerate the integer parameters in Section 1 subject to (1) and identify side tuples under the twelve symmetries. The second search generates an independent inventory by closed walks. Section 6 gives a third count.
+
+\itemhead{Area test.}
+Write \(N=6n^2\). For integer defect at most \(D\), the minimum area \(a\) lies between \(1\) and \(N/2\). For each such \(a\), define the window \([a,a+D]\). A necessary condition is
+\[
+ [z^N]\prod_{k=a}^{a+D}(1+z^k)^{\capn(k)}>0. \tag{2}
+\]
+Each class can be selected at most once. The polynomial tests only sizes. To insist that \(a\) actually occurs, reserve one class of size \(a\) in (2), decrease its exponent by one and test the coefficient at \(N-a\). This fails immediately if \(\capn(a)=0\).
+
+At \(n=13,\ D=4\) the two tests leave 65 and 54 windows respectively. For the particular window \(44,\ldots,48\) there are \(6,4,7,7,9\) classes. The equation
+\[
+ \sum_{i=0}^4(44+i)m_i=1\,014,\qquad
+ 1\le m_0\le6,\quad 0\le m_i\le c_{13}(44+i)\quad(i>0)
+\]
+has 42 solutions. All use 22 pieces. Indeed 21 pieces hold at most \(1\,008\) cells and 23 pieces would require 21 or more of area 44. Larger counts already exceed the board area.
+
+\itemhead{Feasible continuations.}
+Let \(u_i\) be the number already used of size \(a+i\). A terminal vector \(m\) respects the class bounds, has \(m_0>0\), and has total area \(N\). The next size \(a+j\) is possible only if some terminal vector dominates \(u+\mathbf e_j\) coordinatewise. Both programs build this finite table. The first memoizes the forward recursion, the second marks all predecessors of terminal vectors. Capacities can be capped at \(\lfloor N/(a+i)\rfloor\). This pruning preserves every completion because its final multiplicities provide just such a vector.
+
+\itemhead{No restriction on the number of pieces.}
+The lower-bound run tests every window in (2), including windows whose exact minimum is impossible. Only the separate census of the shortest witnesses uses a piece-count observation.
+
+\pagehead{3}{A complete geometric search}
+At a lattice vertex \(v\), sector \(j\) denotes the unit face with corners \(v,v+d_j,v+d_{j+1}\). A sector is free if that face lies inside the board and is uncovered. A \emph{corner} here means a maximal cyclic run of one or two free sectors. Several runs may occur at a vertex.
+
+\itemhead{Corner lemma.}
+Every nonempty remainder has a corner. Among all vertices of free triangles take one with least \(y\), then least \(x\). Its incident free faces can use only directions \(d_0,d_1,d_2\): a downward edge or a leftward horizontal edge contradicts the choice. Therefore its nonempty sector set is contained in \(\{0,1\}\).
+
+A convex piece at such a run occupies consecutive sectors. It cannot pass through a blocked sector or occupy a straight angle in the run. A one-sector run forces a \(60^\circ\) corner of a piece. A two-sector run is covered either by one \(120^\circ\) corner or by two \(60^\circ\) corners. In the split case, choosing the piece at either specified end suffices. If either end has no legal acute candidate the split is impossible.
+
+{\centering\includegraphics[width=.88\linewidth]{../figures/sectors.pdf}\par}
+\captiontext{Figure 2.}{Gray sectors are blocked. A single free sector forces (i). Two consecutive free sectors can be filled by one piece (ii) or by two (iii). Heavy lines mark piece boundaries at the vertex.}
+
+\itemhead{Templates.}
+To cover a run beginning at sector \(j\), first work in direction 0. Translate \((p,0)\) of Section 1 to \(0\), requiring \(w>p\) so the outgoing edge is present. The resulting supports are
+\[
+ s=(w-p,w+b-p-q,b,p,0,0).
+\]
+The angle is \(60^\circ\) when \(p=0\), and \(120^\circ\) otherwise. Every possible incident piece occurs: translate its corner to the origin, rotate its outgoing direction to \(d_0\) and take its tight bounding box. Rotating back through \(j\) steps and translating to \(v\) gives \(h_{i+j}=s_i+f_{i+j}(v)\). For the other end of a split, use \(j+1\) for the acute case.
+
+\itemhead{Separation lemma.}
+For full-dimensional \(P(h)\) and \(P(k)\),
+\[
+ \operatorname{int}P(h)\cap\operatorname{int}P(k)=\varnothing
+ \quad\Longleftrightarrow\quad
+ \exists i\quad h_i+k_{i+3}\le0. \tag{3}
+\]
+The implication from right to left follows from the separating line. For the converse, \(0\) is outside the interior of the Minkowski difference \(P(h)-P(k)\). To see the contrapositive, any interior point of the difference is a strict convex combination of an interior difference and another point of the difference, so can be written as a difference of interior points. Each edge of the difference inherits its direction from at least one summand: the exposed face is the sum of the two exposed faces. Its facet normals therefore occur among the \(f_i\), with support \(h_i+k_{i+3}\). At least one facet inequality fails to be strict at \(0\), proving (3).
+
+\itemhead{Branching.}
+Reject a candidate if it lies outside the board, overlaps a previous piece by (3), repeats a class, or violates the area table. Choose a run with fewest surviving options, then branch over all of them. The bit sets in \src{code/search.cpp} implement unions and intersections of support thresholds. An unchanged run can reuse its parent candidates, since previously failed constraints stay failed. The \texttt{--fresh} option recomputes them.
+
+\pagehead{4}{Completeness and independent checks}
+\itemhead{Maintaining the remainder.}
+The support search stores six incident bits per vertex. Placing a tile toggles the sectors on its perimeter. Its strictly interior vertices are left inert: immediately before placement all sectors there were free, and no later nonoverlapping piece can reach those vertices. Thus no true corner is lost and no false one is created. A changed perimeter vertex is reexamined for all of its runs. Backtracking reverses the same toggles.
+
+\itemhead{Board symmetry.}
+Fix a total order on classes, and choose a least class among the tiles meeting a vertex of \(H_n\). An isometry of the board maps one of its corner sectors to sector 0 of \((0,-n)\), because the twelve marked corner sectors are transitive. If the tile covers both sectors there, reflection about the bisector can impose an order on its incident side lengths. Thus one may fix this initial sector, impose that order and reject smaller-ranked classes at other board corners. Using fewer of these rejections is also safe. Surviving duplicate representatives are identified only after enumeration. The raw mode omits these reductions.
+
+\itemhead{Induction.}
+Consider a completion in the chosen symmetry position. At each step it supplies one of the alternatives of the selected run. None of the tests can remove that alternative. Its removal from the completion leaves a completion of a strictly smaller free area. Conversely, a path reaching total area \(N\) consists of admissible pieces and covers all cells, so gives a partition. This proves both completeness and soundness. The argument allows disconnected remainders, T-junctions and contacts at a point.
+
+\parahead{A second geometric implementation}
+\src{checks/rows.cpp} generates boundary walks independently. Fix a positive first edge \(a_0\), then \(a_1,a_2,a_3\ge0\). Closure determines
+\[
+ a_4=a_0+a_1-a_3,\qquad a_5=a_2+a_3-a_0.
+\]
+All lengths must be nonnegative. Consecutive lengths sum to at most \(2n\), since each sum is a lattice width. Two adjacent zeros would force the walk into a line or prevent closure. The program tests every permitted walk, computes its area by determinants and checks translation ranges directly. It identifies a class by the sorted set of true corners, normalized under translations and the twelve linear symmetries.
+
+Every face is represented by three times its centroid. The program rasterizes the walk and tests overlaps using packed rows in three orientations. For a run starting at \(d_j\), divide the \(120^\circ\) wedge along \(d_{j+1}\). In the bases \((d_j,d_{j+1})\) and \((d_{j+2},d_{j+1})\), each part is a first-quadrant box cut by an upper bound on the sum. In row \(y\), its unit faces form an initial interval of nonincreasing length as \(y\) increases. The program checks these facts on every template. A placement fits exactly when every interval fits the corresponding free prefix. Only new record-low prefix lengths need testing. The full face rows are updated in all three orientations and the six sectors are reconstructed from neighboring rows. This test uses no polygon separation formula.
+
+\pagehead{5}{Search results and orbit counts}
+\itemhead{The exclusion.}
+The support search excludes all 65 windows at \(n=13,\ D=4\). Eleven close by arithmetic alone. The other 54 trees contain \(\lowerA\) nodes in total, with no cover. Each node is a partial packing, including the root. Parallel runs count their common prefix once. Thus every partition has defect at least 5, and Figure 1 attains this bound.
+
+\heavytable
+
+The table counts nodes. The row program independently excludes 64 windows at \(D=4\) (\(\lowerB\) nodes). For \(a=44\) it checks 48 of 384 parts, omitted from the table. The proof for this window uses the complete support search. The row program also excludes all 43 windows at \(D=3\).
+
+\itemhead{Partitions with at most 13 pieces.}
+If \(r\le13\) and the defect is at most 5, then \(1\,014\le ra+5(r-1)\), so \(a\ge74\). At defect at most 5 we ran all 59 surviving windows with \(a\ge74\) without any symmetry restriction. Both programs found exactly 24 distinct partitions. All have minimum 75 and all use 13 pieces. The two orbits in Figure 1 account for these 24 partitions. In fact the unique class of A fixes its center \((-3,-8)\), which lies on no reflection axis of the board and is not the origin. Its stabilizer is trivial. Hence each orbit has size 12 and the two illustrated partitions are inequivalent. On their common trapezoid \(8\le x\le13,\ -13\le y\le13-x\), the reflection \((x,y)\mapsto(x,-x-y)\) exchanges the two cuts.
+
+\censustable
+\captiontext{Table 2.}{\(C(n)\) counts fitting shapes up to congruence and \(P(n)\) counts their placements. Both omit the whole board. The orbit column counts all optimal partitions at sides 1 through 12. The starred row counts only partitions with at most 13 pieces and defect at most 5.}
+
+For \(n\le12\) both programs first exclude smaller defects than those in \cite[Observation 9.1]{R}, then enumerate at the optimum. The orbit key sorts the supports after a \emph{single common} board symmetry acts on all pieces and takes the least such list. Counts through side 7 reproduce \cite[§9]{R}. For side 9, the two eight-piece partitions coexist with 141 thirteen-piece ones. A representative of every reported orbit is provided in \src{results/representatives.json}.
+
+\pagehead{6}{The number of fitting shapes for every side}
+The two inventory columns in Table 2 admit explicit formulas independent of the search. Write \(\epsilon_n=0\) for even \(n\) and \(1\) for odd \(n\).
+
+\itemhead{Theorem 2.}
+For every integer \(n\ge1\), the number of positive-area congruence classes fitting \(H_n\), excluding \(H_n\) itself, satisfies
+\classformula
+
+\itemhead{Proof.}
+The dihedral group acts as the full permutation group on the three unoriented lattice axes. Sort the three widths of Section 2 so that \(w\le b\le t\). Central inversion exchanges \(p,q\) while preserving the widths, so take \(p\le q\). This gives exactly one parameter quadruple in each class. Indeed \(w,b,t\) determine \(p+q=w+b-t\), and the area gives \(p^2+q^2=2wb-A\), so the ordered pair is unique even in the presence of width ties.
+
+Set \(i=p,\ j=q-p,\ k=w-p-q,\ \ell=b-w\). All four are nonnegative since \(t\ge b\). In the reverse direction
+\[
+ w=2i+j+k,\qquad b=w+\ell,\qquad t=2i+j+2k+\ell.
+\]
+The two effective fit conditions in (1) reduce to
+\[
+ 2i+j+2k+\ell\le2n,\qquad 3i+2j+2k+\ell\le3n.
+\]
+There are \(2n+1\) degenerate choices with \(w=0\), namely \(i=j=k=0,\ 0\le\ell\le2n\). Every choice with \(w>0\) has positive area, since \(p+q\le w\) gives \(2wb-p^2-q^2\ge w^2\). The board itself accounts for one further deletion.
+
+For fixed \(m=n-i\), let \(F(s)\) count the pairs \(k,\ell\ge0\) with \(2k+\ell\le s\), and take \(F(s)=0\) for \(s<0\). Summation gives
+\(F(2u)=(u+1)^2\), \(F(2u+1)=(u+1)(u+2)\).
+For \(0\le j\le m\) use \(s=2m-j\), and for \(j>m\) use \(s=3m-2j\). The count before deletion is therefore
+\[
+ \sum_{m=0}^n\left(\sum_{s=0}^{2m}F(s)-G(m)\right),\qquad
+ G(m)=\sum_{r\ge0} F(m-1-2r).
+\]
+The inner sum is \((m+1)(m+2)(4m+3)/6\). The subtractions are
+\[
+ G(2u)=\frac{u(u+1)(u+2)}3,\qquad
+ G(2u+1)=\frac{(u+1)(u+2)(2u+3)}6.
+\]
+Summing the main terms gives \((n+1)^2(n+2)(n+3)/6\). Summing \(G\) gives \(n(n+2)(n+4)^2/96\) for even \(n\), and \((n+1)^2(n+3)(n+5)/96\) for odd \(n\). These identities also follow by taking first differences. Subtracting \(2n+2\) proves the formula. \qedsymbol
+
+The same sorted parameterization lists classes by area without an orbit hash. In particular it checks all the capacities used in (2) by a third method.
+
+\pagehead{7}{The number of placements for every side}
+\itemhead{Theorem 3.}
+The number of distinct positive-area polygons positioned in \(H_n\), excluding the board itself, satisfies for \(n\ge1\)
+\placeformula
+\itemhead{Proof.}
+Use tight supports as absolute coordinates. Including zero-area objects, the vectors are precisely the integral points of \(nQ\), where
+\[
+ Q=\{h\in\mathbb R^6:h_i\le1,\quad h_i-h_{i-1}-h_{i+1}\le0
+                          \text{ for all }i\}.
+\]
+Necessity follows from \(f_i=f_{i-1}+f_{i+1}\). Conversely the six homogeneous inequalities say that every entry of the side tuple of Section 1 is nonnegative. Thus \(w,b\ge0\) and \(0\le p,q\le\min(w,b)\); the clipped box realizes all six supports, including in degenerate cases. Integer bounds give lattice vertices. Also \(h_i+h_{i+3}\ge0\), so \(Q\) is bounded. The constant vector \(h_i=1/2\) is a strict interior point.
+
+\itemhead{Period bound.}
+The constraint matrix stacks \(I_6\) over the cyclic matrix \(B\) whose rows have \(1\) on the diagonal and \(-1\) in the two neighboring positions. Every maximal minor has absolute value at most 2. An integer check of all \(\binom{12}{6}=924\) determinants gives respectively \(430,492,2\) with absolute values \(0,1,2\). The following argument also gives the bound directly.
+
+Expanding along identity rows reduces to a square minor of \(B\). The kernel of \(B\) consists of the vectors \((x,x+y,y,-x,-x-y,-y)\), as follows by the recurrence. Thus its rank is 4. Minors of order at most 2 pose no problem. For order 3, if every row has at most two entries of magnitude 1, Hadamard's bound is \(2^{3/2}<3\). Otherwise the columns are three consecutive indices. A row with at most one nonzero reduces by expansion to order 2. In the remaining case the rows are the same three indices up to order, with determinant of magnitude 1.
+
+For order 4, omitting opposite columns gives dependent retained columns by the kernel description. For any other omitted pair, the corresponding two rows in the displayed kernel basis have determinant \(\pm1\). Both omitted columns are then integer combinations of the other four. All such retained sets are bases of the same column lattice, hence differ by unimodular transformations. Apply the same argument to the rows by symmetry. Every nonzero minor of order 4 thus has the magnitude of a consecutive principal minor of that order, which is 1 by the tridiagonal recurrence \(D_j=D_{j-1}-D_{j-2}\), \(D_0=D_1=1\).
+
+Cramer's rule gives denominator dividing 2 at each vertex of \(Q\). By the rational Ehrhart theorem \cite[Theorem 3.23]{BR}, \(\#(nQ\cap\mathbb Z^6)\) is polynomial of degree at most 6 on each parity. Degenerate vectors represent a point or a positive-length segment in a lattice direction. The number to discard, including the board, is
+\[
+ 1+(3n^2+3n+1)+3\sum_{u=-n}^n \binom{2n+1-|u|}{2}
+ =7n^3+9n^2+5n+2.
+\]
+Here each row of a given direction contains \(2n+1-|u|\) lattice points. It remains to determine the two polynomials for \(P(n)\).
+
+\pagehead{8}{Interpolation, verification and scope}
+\itemhead{Completing Theorem 3.}
+Seven evaluations on each parity suffice. For clarity, a short independent sum gives these values without generating a single search tree. Use the ordered parameters \(1\le w,b\le2n,\ 0\le p,q\le\min(w,b)\) and \(1\le w+b-p-q\le2n\). Put \(A=2n-w,\ B=2n-b\),
+\[
+ T(k)=\begin{cases}(k+1)(k+2)/2&k\ge0,\\0&k<0,\end{cases}
+ \qquad
+ L(k)=T(k)-T(k-A-1)-T(k-B-1)+T(k-A-B-2).
+\]
+By inclusion-exclusion \(L(k)\) counts pairs in the integer rectangle \([0,A]\times[0,B]\) of sum at most \(k\). The two forbidden tails of the sum in Section 2 are disjoint. Reverse both coordinates to count the upper tail. Thus
+\[
+ P(n)=-1+\sum_{w,b,p,q}
+  \bigl((A+1)(B+1)-L(n-p-1)-L(n-q-1)\bigr).
+\]
+The bounding box and cuts are unique in this fixed orientation. Evaluating the sum gives
+{\small\checksums}
+Substitution in Theorem 3 matches all fourteen entries. The parity degree bound proves the identity for all \(n\ge1\). The loops and the determinant check appear in \src{checks/census.py}. \qedsymbol
+
+\parahead{What the certificates establish}
+For the upper bound, \src{checks/witness.py} explicitly lists the unit faces, compares their total area with the convex hull of each piece, checks exact coverage and compares the actual vertex sets under the twelve isometries. In translated coordinates, a cell at \((x,y)\) of orientation \(u=0,1\) has coordinate extrema \(x,x+1\) and \(y,y+1\), and sum extrema \(x+y+u,x+y+u+1\). The Lean file \src{checks/Upper.lean} uses these tests on both lists and checks cardinalities, areas and side tuples by kernel reduction.
+
+The lower bound is a computer-assisted proof. Its trusted steps include the geometry in Sections 1--4, the support search in C++, its compiler and execution. The Lean checks cover the explicit finite constructions. No claim of a formalization of the exclusion or of the geometric lemmas is made. The repository provides both programs, a replay procedure and checks on all orbit representatives.
+
+\itemhead{Research note.}
+Prepared with OpenAI Codex for the public project \href{\repo}{wxhbjsdfz-cell/sophie-taeuber-arp}. The programs and manuscript were generated with AI assistance. The two algorithms were written in the same project. This preprint has not undergone peer review.
+
+\references
+\end{document}

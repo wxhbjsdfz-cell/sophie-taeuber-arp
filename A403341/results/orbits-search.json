@@ -1,0 +1,6258 @@
+{
+  "1": {
+    "n": 1,
+    "d": 2,
+    "minimum_from": 1,
+    "classes": 3,
+    "placements": 18,
+    "windows": 1,
+    "exact_minima": 1,
+    "nodes": 16,
+    "records": [
+      {
+        "a": 1,
+        "templates": 7,
+        "nodes": 16,
+        "levels": [
+          1,
+          6,
+          5,
+          4
+        ],
+        "covers": 4,
+        "orbits": 1
+      }
+    ],
+    "orbits": 1,
+    "by_pieces": {
+      "3": 1
+    }
+  },
+  "2": {
+    "n": 2,
+    "d": 4,
+    "minimum_from": 1,
+    "classes": 21,
+    "placements": 327,
+    "windows": 9,
+    "exact_minima": 8,
+    "nodes": 535,
+    "records": [
+      {
+        "a": 2,
+        "templates": 20,
+        "nodes": 309,
+        "levels": [
+          1,
+          14,
+          32,
+          74,
+          106,
+          56,
+          26
+        ],
+        "covers": 26,
+        "orbits": 13
+      },
+      {
+        "a": 3,
+        "templates": 27,
+        "nodes": 88,
+        "levels": [
+          1,
+          17,
+          26,
+          39,
+          5
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 4,
+        "templates": 29,
+        "nodes": 86,
+        "levels": [
+          1,
+          17,
+          27,
+          28,
+          13
+        ],
+        "covers": 13,
+        "orbits": 7
+      },
+      {
+        "a": 5,
+        "templates": 18,
+        "nodes": 16,
+        "levels": [
+          1,
+          9,
+          6
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 6,
+        "templates": 14,
+        "nodes": 9,
+        "levels": [
+          1,
+          8
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 7,
+        "templates": 19,
+        "nodes": 14,
+        "levels": [
+          1,
+          11,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 9,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 10,
+        "templates": 11,
+        "nodes": 5,
+        "levels": [
+          1,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 11,
+        "templates": 12,
+        "nodes": 8,
+        "levels": [
+          1,
+          7
+        ],
+        "covers": 0,
+        "orbits": 0
+      }
+    ],
+    "orbits": 20,
+    "by_pieces": {
+      "4": 7,
+      "6": 13
+    }
+  },
+  "3": {
+    "n": 3,
+    "d": 3,
+    "minimum_from": 1,
+    "classes": 64,
+    "placements": 2067,
+    "windows": 12,
+    "exact_minima": 9,
+    "nodes": 950,
+    "records": [
+      {
+        "a": 6,
+        "templates": 29,
+        "nodes": 684,
+        "levels": [
+          1,
+          18,
+          59,
+          142,
+          235,
+          167,
+          48,
+          14
+        ],
+        "covers": 14,
+        "orbits": 9
+      },
+      {
+        "a": 7,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 8,
+        "templates": 36,
+        "nodes": 97,
+        "levels": [
+          1,
+          20,
+          26,
+          28,
+          20,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 9,
+        "templates": 34,
+        "nodes": 52,
+        "levels": [
+          1,
+          20,
+          19,
+          12
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 10,
+        "templates": 29,
+        "nodes": 30,
+        "levels": [
+          1,
+          18,
+          11
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 12,
+        "templates": 32,
+        "nodes": 39,
+        "levels": [
+          1,
+          19,
+          13,
+          6
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 16,
+        "templates": 28,
+        "nodes": 15,
+        "levels": [
+          1,
+          12,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 17,
+        "templates": 26,
+        "nodes": 16,
+        "levels": [
+          1,
+          13,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 24,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 25,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 26,
+        "templates": 21,
+        "nodes": 9,
+        "levels": [
+          1,
+          8
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 27,
+        "templates": 10,
+        "nodes": 8,
+        "levels": [
+          1,
+          7
+        ],
+        "covers": 0,
+        "orbits": 0
+      }
+    ],
+    "orbits": 9,
+    "by_pieces": {
+      "7": 9
+    }
+  },
+  "4": {
+    "n": 4,
+    "d": 4,
+    "minimum_from": 1,
+    "classes": 149,
+    "placements": 8249,
+    "windows": 26,
+    "exact_minima": 17,
+    "nodes": 43926,
+    "records": [
+      {
+        "a": 8,
+        "templates": 48,
+        "nodes": 38728,
+        "levels": [
+          1,
+          31,
+          200,
+          993,
+          3680,
+          8358,
+          12249,
+          9391,
+          3310,
+          500,
+          15
+        ],
+        "covers": 15,
+        "orbits": 8
+      },
+      {
+        "a": 9,
+        "templates": 38,
+        "nodes": 1979,
+        "levels": [
+          1,
+          23,
+          91,
+          271,
+          525,
+          571,
+          389,
+          101,
+          7
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 10,
+        "templates": 51,
+        "nodes": 570,
+        "levels": [
+          1,
+          28,
+          95,
+          197,
+          173,
+          75,
+          1
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 11,
+        "templates": 62,
+        "nodes": 503,
+        "levels": [
+          1,
+          36,
+          117,
+          195,
+          123,
+          31
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 12,
+        "templates": 60,
+        "nodes": 897,
+        "levels": [
+          1,
+          35,
+          114,
+          275,
+          316,
+          149,
+          7
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 13,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 14,
+        "templates": 52,
+        "nodes": 411,
+        "levels": [
+          1,
+          32,
+          80,
+          140,
+          127,
+          31
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 15,
+        "templates": 56,
+        "nodes": 340,
+        "levels": [
+          1,
+          35,
+          89,
+          103,
+          72,
+          40
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 16,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 17,
+        "templates": 48,
+        "nodes": 154,
+        "levels": [
+          1,
+          28,
+          51,
+          50,
+          24
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 18,
+        "templates": 54,
+        "nodes": 145,
+        "levels": [
+          1,
+          30,
+          61,
+          46,
+          7
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 20,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 21,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 22,
+        "templates": 73,
+        "nodes": 41,
+        "levels": [
+          1,
+          35,
+          5
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 23,
+        "templates": 82,
+        "nodes": 57,
+        "levels": [
+          1,
+          40,
+          12,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 24,
+        "templates": 17,
+        "nodes": 11,
+        "levels": [
+          1,
+          8,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 28,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 29,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 30,
+        "templates": 52,
+        "nodes": 28,
+        "levels": [
+          1,
+          22,
+          5
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 31,
+        "templates": 57,
+        "nodes": 32,
+        "levels": [
+          1,
+          24,
+          7
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 32,
+        "templates": 19,
+        "nodes": 13,
+        "levels": [
+          1,
+          10,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 44,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 45,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 46,
+        "templates": 31,
+        "nodes": 10,
+        "levels": [
+          1,
+          9
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 47,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 48,
+        "templates": 10,
+        "nodes": 7,
+        "levels": [
+          1,
+          6
+        ],
+        "covers": 0,
+        "orbits": 0
+      }
+    ],
+    "orbits": 8,
+    "by_pieces": {
+      "10": 8
+    }
+  },
+  "5": {
+    "n": 5,
+    "d": 3,
+    "minimum_from": 1,
+    "classes": 294,
+    "placements": 25150,
+    "windows": 20,
+    "exact_minima": 15,
+    "nodes": 5809,
+    "records": [
+      {
+        "a": 13,
+        "templates": 52,
+        "nodes": 2566,
+        "levels": [
+          1,
+          29,
+          142,
+          553,
+          889,
+          661,
+          259,
+          32
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 15,
+        "templates": 52,
+        "nodes": 1409,
+        "levels": [
+          1,
+          30,
+          107,
+          279,
+          433,
+          398,
+          145,
+          16
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 16,
+        "templates": 34,
+        "nodes": 178,
+        "levels": [
+          1,
+          19,
+          33,
+          46,
+          52,
+          23,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 17,
+        "templates": 56,
+        "nodes": 498,
+        "levels": [
+          1,
+          33,
+          108,
+          165,
+          139,
+          52
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 20,
+        "templates": 58,
+        "nodes": 494,
+        "levels": [
+          1,
+          36,
+          125,
+          163,
+          139,
+          30
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 23,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 24,
+        "templates": 57,
+        "nodes": 348,
+        "levels": [
+          1,
+          32,
+          83,
+          113,
+          91,
+          28
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 28,
+        "templates": 76,
+        "nodes": 64,
+        "levels": [
+          1,
+          39,
+          20,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 29,
+        "templates": 57,
+        "nodes": 45,
+        "levels": [
+          1,
+          30,
+          12,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 35,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 36,
+        "templates": 76,
+        "nodes": 91,
+        "levels": [
+          1,
+          38,
+          30,
+          20,
+          2
+        ],
+        "covers": 2,
+        "orbits": 1
+      },
+      {
+        "a": 37,
+        "templates": 33,
+        "nodes": 17,
+        "levels": [
+          1,
+          15,
+          1
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 47,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 48,
+        "templates": 44,
+        "nodes": 20,
+        "levels": [
+          1,
+          19
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 49,
+        "templates": 86,
+        "nodes": 41,
+        "levels": [
+          1,
+          36,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 50,
+        "templates": 24,
+        "nodes": 12,
+        "levels": [
+          1,
+          11
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 72,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 73,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 74,
+        "templates": 44,
+        "nodes": 17,
+        "levels": [
+          1,
+          16
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 75,
+        "templates": 32,
+        "nodes": 9,
+        "levels": [
+          1,
+          8
+        ],
+        "covers": 0,
+        "orbits": 0
+      }
+    ],
+    "orbits": 1,
+    "by_pieces": {
+      "4": 1
+    }
+  },
+  "6": {
+    "n": 6,
+    "d": 4,
+    "minimum_from": 1,
+    "classes": 524,
+    "placements": 64109,
+    "windows": 36,
+    "exact_minima": 29,
+    "nodes": 9040776,
+    "records": [
+      {
+        "a": 12,
+        "templates": 64,
+        "nodes": 8725477,
+        "levels": [
+          1,
+          40,
+          451,
+          4338,
+          30442,
+          146205,
+          488281,
+          1177841,
+          2051160,
+          2340186,
+          1637764,
+          679158,
+          149516,
+          18414,
+          1616,
+          64
+        ],
+        "covers": 64,
+        "orbits": 32
+      },
+      {
+        "a": 15,
+        "templates": 72,
+        "nodes": 120054,
+        "levels": [
+          1,
+          42,
+          355,
+          2536,
+          11040,
+          24513,
+          33069,
+          28184,
+          14918,
+          4334,
+          773,
+          273,
+          16
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 16,
+        "templates": 76,
+        "nodes": 110801,
+        "levels": [
+          1,
+          45,
+          375,
+          2360,
+          9356,
+          20215,
+          28013,
+          27809,
+          16140,
+          5404,
+          1034,
+          49
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 18,
+        "templates": 74,
+        "nodes": 4389,
+        "levels": [
+          1,
+          42,
+          234,
+          758,
+          1410,
+          1208,
+          622,
+          102,
+          12
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 19,
+        "templates": 94,
+        "nodes": 7223,
+        "levels": [
+          1,
+          55,
+          348,
+          1211,
+          2318,
+          2074,
+          1029,
+          185,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 20,
+        "templates": 91,
+        "nodes": 51495,
+        "levels": [
+          1,
+          55,
+          413,
+          1992,
+          6423,
+          14015,
+          16543,
+          9317,
+          2645,
+          91
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 21,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 22,
+        "templates": 81,
+        "nodes": 3625,
+        "levels": [
+          1,
+          50,
+          285,
+          672,
+          1037,
+          1090,
+          396,
+          94
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 23,
+        "templates": 86,
+        "nodes": 7641,
+        "levels": [
+          1,
+          56,
+          354,
+          1095,
+          1996,
+          2464,
+          1384,
+          287,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 24,
+        "templates": 69,
+        "nodes": 2385,
+        "levels": [
+          1,
+          44,
+          272,
+          606,
+          796,
+          576,
+          90
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 25,
+        "templates": 69,
+        "nodes": 1641,
+        "levels": [
+          1,
+          42,
+          200,
+          355,
+          525,
+          425,
+          88,
+          5
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 28,
+        "templates": 103,
+        "nodes": 3102,
+        "levels": [
+          1,
+          55,
+          355,
+          785,
+          1090,
+          725,
+          91
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 29,
+        "templates": 90,
+        "nodes": 901,
+        "levels": [
+          1,
+          48,
+          201,
+          319,
+          239,
+          73,
+          20
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 30,
+        "templates": 94,
+        "nodes": 512,
+        "levels": [
+          1,
+          49,
+          184,
+          220,
+          56,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 33,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 34,
+        "templates": 106,
+        "nodes": 260,
+        "levels": [
+          1,
+          56,
+          134,
+          63,
+          6
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 35,
+        "templates": 126,
+        "nodes": 403,
+        "levels": [
+          1,
+          68,
+          161,
+          153,
+          20
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 40,
+        "templates": 65,
+        "nodes": 71,
+        "levels": [
+          1,
+          34,
+          27,
+          7,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 41,
+        "templates": 107,
+        "nodes": 230,
+        "levels": [
+          1,
+          52,
+          116,
+          54,
+          7
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 42,
+        "templates": 120,
+        "nodes": 156,
+        "levels": [
+          1,
+          57,
+          85,
+          13
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 43,
+        "templates": 68,
+        "nodes": 37,
+        "levels": [
+          1,
+          34,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 50,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 51,
+        "templates": 74,
+        "nodes": 47,
+        "levels": [
+          1,
+          36,
+          10
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 52,
+        "templates": 151,
+        "nodes": 87,
+        "levels": [
+          1,
+          63,
+          23
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 53,
+        "templates": 127,
+        "nodes": 63,
+        "levels": [
+          1,
+          53,
+          9
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 54,
+        "templates": 27,
+        "nodes": 12,
+        "levels": [
+          1,
+          11
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 68,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 69,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 70,
+        "templates": 97,
+        "nodes": 40,
+        "levels": [
+          1,
+          39
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 71,
+        "templates": 117,
+        "nodes": 57,
+        "levels": [
+          1,
+          52,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 72,
+        "templates": 25,
+        "nodes": 15,
+        "levels": [
+          1,
+          12,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 104,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 105,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 106,
+        "templates": 55,
+        "nodes": 18,
+        "levels": [
+          1,
+          17
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 107,
+        "templates": 66,
+        "nodes": 21,
+        "levels": [
+          1,
+          20
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 108,
+        "templates": 26,
+        "nodes": 13,
+        "levels": [
+          1,
+          12
+        ],
+        "covers": 0,
+        "orbits": 0
+      }
+    ],
+    "orbits": 32,
+    "by_pieces": {
+      "15": 32
+    }
+  },
+  "7": {
+    "n": 7,
+    "d": 4,
+    "minimum_from": 1,
+    "classes": 864,
+    "placements": 143721,
+    "windows": 39,
+    "exact_minima": 33,
+    "nodes": 1527317,
+    "records": [
+      {
+        "a": 19,
+        "templates": 94,
+        "nodes": 123474,
+        "levels": [
+          1,
+          55,
+          540,
+          3812,
+          15788,
+          32830,
+          36317,
+          24023,
+          8494,
+          1523,
+          91
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 20,
+        "templates": 95,
+        "nodes": 1009510,
+        "levels": [
+          1,
+          57,
+          646,
+          5459,
+          29435,
+          85880,
+          178202,
+          255851,
+          244639,
+          154012,
+          49827,
+          5382,
+          119
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 21,
+        "templates": 73,
+        "nodes": 30039,
+        "levels": [
+          1,
+          43,
+          323,
+          1826,
+          6046,
+          9416,
+          8671,
+          3156,
+          544,
+          13
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 22,
+        "templates": 93,
+        "nodes": 19469,
+        "levels": [
+          1,
+          54,
+          371,
+          1504,
+          4433,
+          6597,
+          4658,
+          1564,
+          268,
+          19
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 23,
+        "templates": 102,
+        "nodes": 218812,
+        "levels": [
+          1,
+          63,
+          546,
+          3438,
+          14702,
+          34110,
+          56516,
+          59591,
+          35764,
+          11661,
+          2123,
+          297
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 24,
+        "templates": 92,
+        "nodes": 40834,
+        "levels": [
+          1,
+          57,
+          450,
+          2413,
+          7416,
+          12191,
+          12480,
+          5144,
+          667,
+          15
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 25,
+        "templates": 81,
+        "nodes": 4863,
+        "levels": [
+          1,
+          49,
+          250,
+          821,
+          1470,
+          1394,
+          699,
+          174,
+          5
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 27,
+        "templates": 100,
+        "nodes": 16085,
+        "levels": [
+          1,
+          61,
+          471,
+          1715,
+          3730,
+          4873,
+          4118,
+          1076,
+          40
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 28,
+        "templates": 103,
+        "nodes": 12199,
+        "levels": [
+          1,
+          61,
+          600,
+          2008,
+          3800,
+          3726,
+          1837,
+          166
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 30,
+        "templates": 63,
+        "nodes": 2593,
+        "levels": [
+          1,
+          37,
+          217,
+          445,
+          838,
+          772,
+          269,
+          14
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 31,
+        "templates": 114,
+        "nodes": 34463,
+        "levels": [
+          1,
+          64,
+          564,
+          2164,
+          5715,
+          10771,
+          10830,
+          4040,
+          312,
+          2
+        ],
+        "covers": 2,
+        "orbits": 1
+      },
+      {
+        "a": 32,
+        "templates": 106,
+        "nodes": 4157,
+        "levels": [
+          1,
+          60,
+          366,
+          800,
+          1328,
+          1085,
+          469,
+          47,
+          1
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 34,
+        "templates": 106,
+        "nodes": 705,
+        "levels": [
+          1,
+          58,
+          245,
+          304,
+          91,
+          6
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 35,
+        "templates": 126,
+        "nodes": 3775,
+        "levels": [
+          1,
+          70,
+          444,
+          1128,
+          1303,
+          756,
+          71,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 36,
+        "templates": 121,
+        "nodes": 880,
+        "levels": [
+          1,
+          66,
+          273,
+          296,
+          202,
+          42
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 39,
+        "templates": 93,
+        "nodes": 264,
+        "levels": [
+          1,
+          50,
+          140,
+          71,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 40,
+        "templates": 128,
+        "nodes": 1338,
+        "levels": [
+          1,
+          67,
+          343,
+          472,
+          357,
+          94,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 41,
+        "templates": 59,
+        "nodes": 90,
+        "levels": [
+          1,
+          31,
+          51,
+          5,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 46,
+        "templates": 97,
+        "nodes": 194,
+        "levels": [
+          1,
+          50,
+          84,
+          47,
+          12
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 47,
+        "templates": 156,
+        "nodes": 1990,
+        "levels": [
+          1,
+          82,
+          338,
+          628,
+          764,
+          173,
+          4
+        ],
+        "covers": 4,
+        "orbits": 2
+      },
+      {
+        "a": 48,
+        "templates": 133,
+        "nodes": 657,
+        "levels": [
+          1,
+          68,
+          216,
+          200,
+          134,
+          38
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 55,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 56,
+        "templates": 136,
+        "nodes": 205,
+        "levels": [
+          1,
+          69,
+          100,
+          35
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 57,
+        "templates": 128,
+        "nodes": 146,
+        "levels": [
+          1,
+          63,
+          65,
+          17
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 58,
+        "templates": 118,
+        "nodes": 112,
+        "levels": [
+          1,
+          59,
+          46,
+          6
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 70,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 71,
+        "templates": 166,
+        "nodes": 74,
+        "levels": [
+          1,
+          72,
+          1
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 72,
+        "templates": 176,
+        "nodes": 178,
+        "levels": [
+          1,
+          77,
+          68,
+          32
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 73,
+        "templates": 99,
+        "nodes": 45,
+        "levels": [
+          1,
+          44
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 94,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 95,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 96,
+        "templates": 159,
+        "nodes": 58,
+        "levels": [
+          1,
+          55,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 97,
+        "templates": 135,
+        "nodes": 50,
+        "levels": [
+          1,
+          47,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 98,
+        "templates": 25,
+        "nodes": 9,
+        "levels": [
+          1,
+          8
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 143,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 144,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 145,
+        "templates": 34,
+        "nodes": 11,
+        "levels": [
+          1,
+          10
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 146,
+        "templates": 71,
+        "nodes": 24,
+        "levels": [
+          1,
+          23
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 147,
+        "templates": 34,
+        "nodes": 14,
+        "levels": [
+          1,
+          13
+        ],
+        "covers": 0,
+        "orbits": 0
+      }
+    ],
+    "orbits": 3,
+    "by_pieces": {
+      "6": 2,
+      "9": 1
+    }
+  },
+  "8": {
+    "n": 8,
+    "d": 4,
+    "minimum_from": 1,
+    "classes": 1347,
+    "placements": 292431,
+    "windows": 47,
+    "exact_minima": 38,
+    "nodes": 16235553,
+    "records": [
+      {
+        "a": 20,
+        "templates": 95,
+        "nodes": 12879805,
+        "levels": [
+          1,
+          57,
+          805,
+          9479,
+          75306,
+          370223,
+          1193181,
+          2603861,
+          3701689,
+          3167078,
+          1413595,
+          300592,
+          37258,
+          5731,
+          881,
+          68
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 22,
+        "templates": 93,
+        "nodes": 500942,
+        "levels": [
+          1,
+          54,
+          611,
+          4846,
+          25067,
+          75102,
+          131709,
+          137333,
+          86961,
+          32203,
+          6330,
+          683,
+          42
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 24,
+        "templates": 96,
+        "nodes": 1746340,
+        "levels": [
+          1,
+          59,
+          638,
+          5534,
+          29034,
+          97652,
+          210727,
+          332673,
+          412471,
+          365205,
+          211902,
+          67782,
+          11689,
+          962,
+          11
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 25,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 26,
+        "templates": 78,
+        "nodes": 10126,
+        "levels": [
+          1,
+          47,
+          281,
+          1189,
+          2733,
+          3387,
+          1801,
+          643,
+          44
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 27,
+        "templates": 116,
+        "nodes": 88137,
+        "levels": [
+          1,
+          68,
+          607,
+          3365,
+          11322,
+          20287,
+          22707,
+          19284,
+          8904,
+          1542,
+          50
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 28,
+        "templates": 119,
+        "nodes": 267727,
+        "levels": [
+          1,
+          70,
+          768,
+          5025,
+          20985,
+          49348,
+          72231,
+          75445,
+          36520,
+          7111,
+          223
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 30,
+        "templates": 102,
+        "nodes": 108561,
+        "levels": [
+          1,
+          61,
+          578,
+          2796,
+          8795,
+          18711,
+          29573,
+          30248,
+          14418,
+          3227,
+          153
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 31,
+        "templates": 118,
+        "nodes": 128191,
+        "levels": [
+          1,
+          72,
+          727,
+          4034,
+          13031,
+          26796,
+          38898,
+          32240,
+          11004,
+          1345,
+          43
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 32,
+        "templates": 106,
+        "nodes": 294849,
+        "levels": [
+          1,
+          66,
+          824,
+          5467,
+          22806,
+          59154,
+          93055,
+          76944,
+          31070,
+          5137,
+          323,
+          2
+        ],
+        "covers": 2,
+        "orbits": 1
+      },
+      {
+        "a": 33,
+        "templates": 87,
+        "nodes": 38327,
+        "levels": [
+          1,
+          52,
+          435,
+          1758,
+          4873,
+          9442,
+          11185,
+          7589,
+          2636,
+          354,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 36,
+        "templates": 121,
+        "nodes": 134332,
+        "levels": [
+          1,
+          68,
+          765,
+          4029,
+          13535,
+          30783,
+          48296,
+          30056,
+          6464,
+          333,
+          2
+        ],
+        "covers": 2,
+        "orbits": 1
+      },
+      {
+        "a": 37,
+        "templates": 113,
+        "nodes": 3720,
+        "levels": [
+          1,
+          63,
+          431,
+          1004,
+          1344,
+          746,
+          131
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 40,
+        "templates": 128,
+        "nodes": 6425,
+        "levels": [
+          1,
+          69,
+          575,
+          1747,
+          2434,
+          1379,
+          217,
+          3
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 41,
+        "templates": 111,
+        "nodes": 2058,
+        "levels": [
+          1,
+          61,
+          382,
+          825,
+          588,
+          190,
+          11
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 44,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 45,
+        "templates": 56,
+        "nodes": 771,
+        "levels": [
+          1,
+          34,
+          128,
+          179,
+          212,
+          161,
+          52,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 46,
+        "templates": 148,
+        "nodes": 5537,
+        "levels": [
+          1,
+          83,
+          580,
+          1332,
+          1768,
+          1391,
+          364,
+          18
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 47,
+        "templates": 156,
+        "nodes": 8849,
+        "levels": [
+          1,
+          88,
+          697,
+          1870,
+          2805,
+          2623,
+          703,
+          62
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 48,
+        "templates": 30,
+        "nodes": 114,
+        "levels": [
+          1,
+          19,
+          38,
+          33,
+          15,
+          8
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 51,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 52,
+        "templates": 180,
+        "nodes": 1755,
+        "levels": [
+          1,
+          90,
+          440,
+          580,
+          495,
+          149
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 53,
+        "templates": 158,
+        "nodes": 4459,
+        "levels": [
+          1,
+          79,
+          458,
+          883,
+          1728,
+          1200,
+          110
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 54,
+        "templates": 163,
+        "nodes": 1746,
+        "levels": [
+          1,
+          80,
+          376,
+          566,
+          585,
+          138
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 60,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 61,
+        "templates": 81,
+        "nodes": 118,
+        "levels": [
+          1,
+          39,
+          64,
+          14
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 62,
+        "templates": 161,
+        "nodes": 773,
+        "levels": [
+          1,
+          82,
+          307,
+          275,
+          101,
+          7
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 63,
+        "templates": 161,
+        "nodes": 636,
+        "levels": [
+          1,
+          83,
+          230,
+          166,
+          136,
+          20
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 64,
+        "templates": 37,
+        "nodes": 50,
+        "levels": [
+          1,
+          21,
+          20,
+          8
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 74,
+        "templates": 133,
+        "nodes": 78,
+        "levels": [
+          1,
+          59,
+          18
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 75,
+        "templates": 214,
+        "nodes": 229,
+        "levels": [
+          1,
+          100,
+          124,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 76,
+        "templates": 230,
+        "nodes": 238,
+        "levels": [
+          1,
+          107,
+          117,
+          13
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 92,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 93,
+        "templates": 31,
+        "nodes": 15,
+        "levels": [
+          1,
+          14
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 94,
+        "templates": 234,
+        "nodes": 173,
+        "levels": [
+          1,
+          105,
+          54,
+          13
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 95,
+        "templates": 235,
+        "nodes": 175,
+        "levels": [
+          1,
+          104,
+          54,
+          16
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 96,
+        "templates": 47,
+        "nodes": 50,
+        "levels": [
+          1,
+          24,
+          13,
+          12
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 124,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 125,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 126,
+        "templates": 173,
+        "nodes": 65,
+        "levels": [
+          1,
+          64
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 127,
+        "templates": 205,
+        "nodes": 83,
+        "levels": [
+          1,
+          78,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 128,
+        "templates": 63,
+        "nodes": 31,
+        "levels": [
+          1,
+          26,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 188,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 189,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 190,
+        "templates": 105,
+        "nodes": 28,
+        "levels": [
+          1,
+          27
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 191,
+        "templates": 83,
+        "nodes": 27,
+        "levels": [
+          1,
+          26
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 192,
+        "templates": 31,
+        "nodes": 13,
+        "levels": [
+          1,
+          12
+        ],
+        "covers": 0,
+        "orbits": 0
+      }
+    ],
+    "orbits": 2,
+    "by_pieces": {
+      "10": 1,
+      "11": 1
+    }
+  },
+  "9": {
+    "n": 9,
+    "d": 5,
+    "minimum_from": 1,
+    "classes": 2005,
+    "placements": 551526,
+    "windows": 61,
+    "exact_minima": 52,
+    "nodes": 1069106478,
+    "records": [
+      {
+        "a": 22,
+        "templates": 117,
+        "nodes": 108112734,
+        "levels": [
+          1,
+          70,
+          1087,
+          14747,
+          134983,
+          800204,
+          3235206,
+          9198346,
+          18838806,
+          26896232,
+          25324417,
+          15542645,
+          6164760,
+          1642307,
+          285815,
+          30634,
+          2297,
+          171,
+          6
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 23,
+        "templates": 125,
+        "nodes": 812417594,
+        "levels": [
+          1,
+          77,
+          1342,
+          20520,
+          217412,
+          1516108,
+          7137864,
+          24684037,
+          65201714,
+          129357248,
+          185763619,
+          188607543,
+          130581111,
+          58089949,
+          16736384,
+          3701789,
+          714911,
+          83531,
+          2434
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 26,
+        "templates": 133,
+        "nodes": 2363769,
+        "levels": [
+          1,
+          78,
+          1112,
+          11139,
+          65980,
+          233723,
+          468852,
+          586270,
+          521903,
+          316301,
+          128257,
+          27357,
+          2613,
+          176,
+          7
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 27,
+        "templates": 147,
+        "nodes": 60650346,
+        "levels": [
+          1,
+          88,
+          1465,
+          18034,
+          133802,
+          662442,
+          2081427,
+          4921362,
+          9306665,
+          13892392,
+          14810131,
+          10177341,
+          3942765,
+          665778,
+          35939,
+          714
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 28,
+        "templates": 133,
+        "nodes": 25178979,
+        "levels": [
+          1,
+          77,
+          1137,
+          11881,
+          76353,
+          339351,
+          994342,
+          2200081,
+          3949370,
+          5702261,
+          5895211,
+          4078421,
+          1617930,
+          293205,
+          19078,
+          280
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 29,
+        "templates": 128,
+        "nodes": 353421,
+        "levels": [
+          1,
+          72,
+          767,
+          5258,
+          21968,
+          56868,
+          87926,
+          89891,
+          60931,
+          24880,
+          4716,
+          143
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 30,
+        "templates": 154,
+        "nodes": 6696517,
+        "levels": [
+          1,
+          90,
+          1243,
+          11175,
+          65620,
+          239678,
+          567066,
+          1071321,
+          1562929,
+          1630346,
+          1077982,
+          406791,
+          59489,
+          2752,
+          34
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 31,
+        "templates": 157,
+        "nodes": 15279690,
+        "levels": [
+          1,
+          95,
+          1474,
+          16616,
+          132584,
+          623251,
+          1723661,
+          3226137,
+          4069629,
+          3420620,
+          1666705,
+          374455,
+          24126,
+          336
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 32,
+        "templates": 130,
+        "nodes": 5924725,
+        "levels": [
+          1,
+          79,
+          990,
+          9054,
+          56694,
+          218805,
+          575045,
+          1209177,
+          1662177,
+          1407186,
+          643584,
+          131635,
+          10211,
+          87
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 33,
+        "templates": 124,
+        "nodes": 156380,
+        "levels": [
+          1,
+          74,
+          716,
+          4039,
+          15879,
+          34240,
+          45358,
+          38136,
+          15302,
+          2516,
+          115,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 34,
+        "templates": 148,
+        "nodes": 391294,
+        "levels": [
+          1,
+          91,
+          1150,
+          8272,
+          34479,
+          80072,
+          111678,
+          103576,
+          45929,
+          5851,
+          193,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 35,
+        "templates": 161,
+        "nodes": 27837891,
+        "levels": [
+          1,
+          99,
+          1736,
+          17280,
+          118560,
+          562371,
+          1908116,
+          4976464,
+          8427854,
+          7854416,
+          3361529,
+          571557,
+          37632,
+          276
+        ],
+        "covers": 276,
+        "orbits": 141
+      },
+      {
+        "a": 36,
+        "templates": 136,
+        "nodes": 462128,
+        "levels": [
+          1,
+          83,
+          1253,
+          8988,
+          37232,
+          94564,
+          139194,
+          123532,
+          50204,
+          6845,
+          232
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 37,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 38,
+        "templates": 149,
+        "nodes": 770805,
+        "levels": [
+          1,
+          85,
+          1157,
+          7418,
+          29411,
+          83397,
+          180008,
+          250363,
+          176844,
+          40136,
+          1968,
+          17
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 39,
+        "templates": 162,
+        "nodes": 1835916,
+        "levels": [
+          1,
+          92,
+          1486,
+          12112,
+          56407,
+          175153,
+          412783,
+          592326,
+          440528,
+          131267,
+          13257,
+          504
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 41,
+        "templates": 139,
+        "nodes": 19494,
+        "levels": [
+          1,
+          76,
+          695,
+          2786,
+          5272,
+          5136,
+          4287,
+          1047,
+          194
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 42,
+        "templates": 175,
+        "nodes": 54647,
+        "levels": [
+          1,
+          96,
+          1092,
+          5285,
+          12446,
+          16155,
+          14196,
+          4816,
+          545,
+          15
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 43,
+        "templates": 195,
+        "nodes": 30825,
+        "levels": [
+          1,
+          109,
+          1337,
+          5868,
+          10558,
+          8882,
+          3712,
+          358
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 45,
+        "templates": 162,
+        "nodes": 48438,
+        "levels": [
+          1,
+          94,
+          1015,
+          4309,
+          10362,
+          15362,
+          13076,
+          3774,
+          439,
+          6
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 46,
+        "templates": 184,
+        "nodes": 150548,
+        "levels": [
+          1,
+          104,
+          1316,
+          6966,
+          22653,
+          42600,
+          48300,
+          23765,
+          4524,
+          319
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 47,
+        "templates": 188,
+        "nodes": 172996,
+        "levels": [
+          1,
+          106,
+          1459,
+          9167,
+          28755,
+          46633,
+          51051,
+          27031,
+          7948,
+          845
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 48,
+        "templates": 153,
+        "nodes": 11961,
+        "levels": [
+          1,
+          86,
+          751,
+          2450,
+          3881,
+          3058,
+          1392,
+          323,
+          19
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 50,
+        "templates": 199,
+        "nodes": 4669,
+        "levels": [
+          1,
+          108,
+          812,
+          1512,
+          1512,
+          617,
+          105,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 51,
+        "templates": 216,
+        "nodes": 49878,
+        "levels": [
+          1,
+          115,
+          1389,
+          5772,
+          11717,
+          15757,
+          11937,
+          3136,
+          54
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 52,
+        "templates": 190,
+        "nodes": 24574,
+        "levels": [
+          1,
+          101,
+          1040,
+          3868,
+          6818,
+          8445,
+          3794,
+          507
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 53,
+        "templates": 148,
+        "nodes": 1154,
+        "levels": [
+          1,
+          80,
+          384,
+          437,
+          229,
+          23
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 57,
+        "templates": 191,
+        "nodes": 2034,
+        "levels": [
+          1,
+          99,
+          570,
+          801,
+          496,
+          67
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 58,
+        "templates": 230,
+        "nodes": 24955,
+        "levels": [
+          1,
+          122,
+          1110,
+          3648,
+          8830,
+          8697,
+          2509,
+          38
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 59,
+        "templates": 254,
+        "nodes": 54441,
+        "levels": [
+          1,
+          135,
+          1364,
+          5604,
+          17727,
+          21149,
+          7718,
+          741,
+          2
+        ],
+        "covers": 2,
+        "orbits": 2
+      },
+      {
+        "a": 60,
+        "templates": 222,
+        "nodes": 4861,
+        "levels": [
+          1,
+          115,
+          782,
+          1516,
+          1775,
+          616,
+          56
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 65,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 66,
+        "templates": 246,
+        "nodes": 2004,
+        "levels": [
+          1,
+          122,
+          696,
+          702,
+          390,
+          90,
+          3
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 67,
+        "templates": 259,
+        "nodes": 4970,
+        "levels": [
+          1,
+          130,
+          951,
+          1563,
+          1916,
+          409
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 68,
+        "templates": 226,
+        "nodes": 4062,
+        "levels": [
+          1,
+          115,
+          893,
+          1528,
+          1245,
+          248,
+          32
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 77,
+        "templates": 70,
+        "nodes": 59,
+        "levels": [
+          1,
+          32,
+          23,
+          3
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 78,
+        "templates": 278,
+        "nodes": 1042,
+        "levels": [
+          1,
+          138,
+          515,
+          335,
+          53
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 79,
+        "templates": 277,
+        "nodes": 3037,
+        "levels": [
+          1,
+          138,
+          720,
+          1157,
+          927,
+          94
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 80,
+        "templates": 240,
+        "nodes": 953,
+        "levels": [
+          1,
+          118,
+          368,
+          347,
+          100,
+          19
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 93,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 94,
+        "templates": 324,
+        "nodes": 447,
+        "levels": [
+          1,
+          149,
+          256,
+          41
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 95,
+        "templates": 322,
+        "nodes": 937,
+        "levels": [
+          1,
+          146,
+          446,
+          286,
+          58
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 96,
+        "templates": 248,
+        "nodes": 429,
+        "levels": [
+          1,
+          114,
+          212,
+          87,
+          15
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 97,
+        "templates": 60,
+        "nodes": 38,
+        "levels": [
+          1,
+          28,
+          8,
+          1
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 117,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 118,
+        "templates": 164,
+        "nodes": 72,
+        "levels": [
+          1,
+          69,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 119,
+        "templates": 352,
+        "nodes": 217,
+        "levels": [
+          1,
+          144,
+          72
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 120,
+        "templates": 292,
+        "nodes": 134,
+        "levels": [
+          1,
+          118,
+          15
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 121,
+        "templates": 123,
+        "nodes": 54,
+        "levels": [
+          1,
+          53
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 157,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 158,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 159,
+        "templates": 243,
+        "nodes": 81,
+        "levels": [
+          1,
+          76,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 160,
+        "templates": 348,
+        "nodes": 113,
+        "levels": [
+          1,
+          110,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 161,
+        "templates": 240,
+        "nodes": 78,
+        "levels": [
+          1,
+          75,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 162,
+        "templates": 45,
+        "nodes": 21,
+        "levels": [
+          1,
+          18,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 238,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 239,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 240,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 241,
+        "templates": 68,
+        "nodes": 20,
+        "levels": [
+          1,
+          19
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 242,
+        "templates": 92,
+        "nodes": 21,
+        "levels": [
+          1,
+          20
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 243,
+        "templates": 80,
+        "nodes": 25,
+        "levels": [
+          1,
+          24
+        ],
+        "covers": 0,
+        "orbits": 0
+      }
+    ],
+    "orbits": 143,
+    "by_pieces": {
+      "8": 2,
+      "13": 141
+    }
+  },
+  "10": {
+    "n": 10,
+    "d": 4,
+    "minimum_from": 1,
+    "classes": 2879,
+    "placements": 978527,
+    "windows": 58,
+    "exact_minima": 47,
+    "nodes": 115079404,
+    "records": [
+      {
+        "a": 28,
+        "templates": 123,
+        "nodes": 58830955,
+        "levels": [
+          1,
+          72,
+          1197,
+          15753,
+          130262,
+          684375,
+          2394608,
+          5901353,
+          10593910,
+          14076251,
+          13268245,
+          8264790,
+          2949948,
+          505522,
+          42267,
+          2357,
+          44
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 30,
+        "templates": 114,
+        "nodes": 3222885,
+        "levels": [
+          1,
+          65,
+          897,
+          9013,
+          54036,
+          200405,
+          460766,
+          722827,
+          769306,
+          598800,
+          305482,
+          87001,
+          13055,
+          1188,
+          42,
+          1
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 31,
+        "templates": 134,
+        "nodes": 8396266,
+        "levels": [
+          1,
+          79,
+          1124,
+          12378,
+          85825,
+          360889,
+          933297,
+          1636886,
+          2080511,
+          1901117,
+          1085016,
+          278647,
+          20230,
+          258,
+          8
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 32,
+        "templates": 126,
+        "nodes": 7048750,
+        "levels": [
+          1,
+          77,
+          1064,
+          11508,
+          77615,
+          322631,
+          826870,
+          1445122,
+          1785727,
+          1524131,
+          809061,
+          221166,
+          23104,
+          667,
+          6
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 33,
+        "templates": 107,
+        "nodes": 478707,
+        "levels": [
+          1,
+          62,
+          590,
+          4436,
+          21345,
+          63708,
+          113502,
+          125008,
+          94887,
+          43233,
+          10797,
+          1085,
+          49,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 35,
+        "templates": 146,
+        "nodes": 4619515,
+        "levels": [
+          1,
+          89,
+          1132,
+          10286,
+          65015,
+          255602,
+          623672,
+          1099212,
+          1337175,
+          923698,
+          279250,
+          23910,
+          471,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 36,
+        "templates": 137,
+        "nodes": 8344243,
+        "levels": [
+          1,
+          83,
+          1149,
+          11245,
+          69934,
+          287377,
+          809580,
+          1676290,
+          2339841,
+          1999826,
+          930906,
+          203287,
+          14550,
+          174
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 38,
+        "templates": 123,
+        "nodes": 1225251,
+        "levels": [
+          1,
+          76,
+          937,
+          7321,
+          32323,
+          97678,
+          197459,
+          310686,
+          335736,
+          192528,
+          47026,
+          3394,
+          86
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 39,
+        "templates": 128,
+        "nodes": 560468,
+        "levels": [
+          1,
+          78,
+          897,
+          6672,
+          28045,
+          73732,
+          124865,
+          154214,
+          122919,
+          44027,
+          4920,
+          98
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 40,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 41,
+        "templates": 97,
+        "nodes": 46661,
+        "levels": [
+          1,
+          57,
+          563,
+          2659,
+          7183,
+          11840,
+          12440,
+          8751,
+          2820,
+          313,
+          34
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 43,
+        "templates": 127,
+        "nodes": 6937,
+        "levels": [
+          1,
+          70,
+          499,
+          1476,
+          2208,
+          1690,
+          847,
+          142,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 44,
+        "templates": 161,
+        "nodes": 21680007,
+        "levels": [
+          1,
+          94,
+          1688,
+          16634,
+          108960,
+          483182,
+          1639060,
+          4037398,
+          6606579,
+          5897537,
+          2474141,
+          399066,
+          15639,
+          28
+        ],
+        "covers": 28,
+        "orbits": 14
+      },
+      {
+        "a": 45,
+        "templates": 123,
+        "nodes": 30474,
+        "levels": [
+          1,
+          71,
+          751,
+          3347,
+          7876,
+          9121,
+          6551,
+          2493,
+          263
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 48,
+        "templates": 137,
+        "nodes": 280499,
+        "levels": [
+          1,
+          78,
+          983,
+          6838,
+          26242,
+          53620,
+          80837,
+          71983,
+          33114,
+          6324,
+          453,
+          26
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 51,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 52,
+        "templates": 180,
+        "nodes": 153747,
+        "levels": [
+          1,
+          98,
+          1236,
+          7500,
+          23038,
+          37976,
+          46103,
+          29513,
+          7792,
+          487,
+          3
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 53,
+        "templates": 158,
+        "nodes": 61989,
+        "levels": [
+          1,
+          87,
+          937,
+          4940,
+          13088,
+          17896,
+          17297,
+          6959,
+          777,
+          7
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 54,
+        "templates": 132,
+        "nodes": 7448,
+        "levels": [
+          1,
+          73,
+          554,
+          1659,
+          2498,
+          1884,
+          707,
+          72
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 57,
+        "templates": 70,
+        "nodes": 1406,
+        "levels": [
+          1,
+          40,
+          230,
+          501,
+          508,
+          111,
+          15
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 58,
+        "templates": 181,
+        "nodes": 11634,
+        "levels": [
+          1,
+          99,
+          909,
+          2735,
+          4485,
+          2486,
+          781,
+          138
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 59,
+        "templates": 209,
+        "nodes": 39231,
+        "levels": [
+          1,
+          117,
+          1478,
+          6855,
+          14702,
+          11772,
+          3605,
+          686,
+          15
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 63,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 64,
+        "templates": 192,
+        "nodes": 11528,
+        "levels": [
+          1,
+          99,
+          866,
+          2846,
+          3943,
+          2960,
+          789,
+          24
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 65,
+        "templates": 163,
+        "nodes": 7312,
+        "levels": [
+          1,
+          82,
+          642,
+          1726,
+          2269,
+          2091,
+          490,
+          11
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 66,
+        "templates": 121,
+        "nodes": 292,
+        "levels": [
+          1,
+          60,
+          164,
+          67
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 72,
+        "templates": 205,
+        "nodes": 2703,
+        "levels": [
+          1,
+          105,
+          740,
+          1042,
+          706,
+          108,
+          1
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 73,
+        "templates": 184,
+        "nodes": 1690,
+        "levels": [
+          1,
+          92,
+          485,
+          565,
+          439,
+          106,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 74,
+        "templates": 201,
+        "nodes": 1447,
+        "levels": [
+          1,
+          101,
+          522,
+          526,
+          266,
+          31
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 82,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 83,
+        "templates": 238,
+        "nodes": 2062,
+        "levels": [
+          1,
+          121,
+          821,
+          732,
+          336,
+          49,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 84,
+        "templates": 215,
+        "nodes": 1881,
+        "levels": [
+          1,
+          105,
+          698,
+          682,
+          312,
+          83
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 85,
+        "templates": 183,
+        "nodes": 434,
+        "levels": [
+          1,
+          87,
+          272,
+          72,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 96,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 97,
+        "templates": 176,
+        "nodes": 192,
+        "levels": [
+          1,
+          83,
+          92,
+          16
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 98,
+        "templates": 229,
+        "nodes": 550,
+        "levels": [
+          1,
+          106,
+          274,
+          147,
+          22
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 99,
+        "templates": 277,
+        "nodes": 566,
+        "levels": [
+          1,
+          124,
+          295,
+          112,
+          34
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 100,
+        "templates": 57,
+        "nodes": 43,
+        "levels": [
+          1,
+          26,
+          16
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 116,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 117,
+        "templates": 113,
+        "nodes": 104,
+        "levels": [
+          1,
+          51,
+          51,
+          1
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 118,
+        "templates": 289,
+        "nodes": 338,
+        "levels": [
+          1,
+          128,
+          174,
+          35
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 119,
+        "templates": 281,
+        "nodes": 389,
+        "levels": [
+          1,
+          129,
+          197,
+          62
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 120,
+        "templates": 60,
+        "nodes": 39,
+        "levels": [
+          1,
+          26,
+          10,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 146,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 147,
+        "templates": 163,
+        "nodes": 70,
+        "levels": [
+          1,
+          69
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 148,
+        "templates": 340,
+        "nodes": 163,
+        "levels": [
+          1,
+          137,
+          25
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 149,
+        "templates": 327,
+        "nodes": 145,
+        "levels": [
+          1,
+          132,
+          12
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 150,
+        "templates": 72,
+        "nodes": 32,
+        "levels": [
+          1,
+          29,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 196,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 197,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 198,
+        "templates": 252,
+        "nodes": 90,
+        "levels": [
+          1,
+          89
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 199,
+        "templates": 317,
+        "nodes": 119,
+        "levels": [
+          1,
+          114,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 200,
+        "templates": 96,
+        "nodes": 39,
+        "levels": [
+          1,
+          36,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 296,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 297,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 298,
+        "templates": 135,
+        "nodes": 27,
+        "levels": [
+          1,
+          26
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 299,
+        "templates": 164,
+        "nodes": 55,
+        "levels": [
+          1,
+          54
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 300,
+        "templates": 78,
+        "nodes": 21,
+        "levels": [
+          1,
+          20
+        ],
+        "covers": 0,
+        "orbits": 0
+      }
+    ],
+    "orbits": 14,
+    "by_pieces": {
+      "13": 14
+    }
+  },
+  "11": {
+    "n": 11,
+    "d": 3,
+    "minimum_from": 1,
+    "classes": 4008,
+    "placements": 1650979,
+    "windows": 34,
+    "exact_minima": 28,
+    "nodes": 12551650,
+    "records": [
+      {
+        "a": 39,
+        "templates": 106,
+        "nodes": 1209174,
+        "levels": [
+          1,
+          64,
+          692,
+          5421,
+          26448,
+          85145,
+          179903,
+          270923,
+          304184,
+          223932,
+          94233,
+          17154,
+          1070,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 41,
+        "templates": 109,
+        "nodes": 53565,
+        "levels": [
+          1,
+          64,
+          560,
+          3091,
+          9510,
+          15507,
+          14169,
+          7549,
+          2772,
+          342
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 44,
+        "templates": 131,
+        "nodes": 1014369,
+        "levels": [
+          1,
+          80,
+          1008,
+          8151,
+          36784,
+          104965,
+          203596,
+          263069,
+          243056,
+          128865,
+          24092,
+          698,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 47,
+        "templates": 120,
+        "nodes": 9949432,
+        "levels": [
+          1,
+          74,
+          1104,
+          9641,
+          56395,
+          241792,
+          693359,
+          1499798,
+          2427257,
+          2648651,
+          1728587,
+          558184,
+          80838,
+          3737,
+          14
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 54,
+        "templates": 142,
+        "nodes": 116687,
+        "levels": [
+          1,
+          79,
+          936,
+          5883,
+          18581,
+          31017,
+          32238,
+          21404,
+          6003,
+          525,
+          20
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 55,
+        "templates": 133,
+        "nodes": 62060,
+        "levels": [
+          1,
+          72,
+          741,
+          3893,
+          10733,
+          15489,
+          16313,
+          11369,
+          3250,
+          196,
+          3
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 59,
+        "templates": 160,
+        "nodes": 48019,
+        "levels": [
+          1,
+          91,
+          984,
+          4651,
+          12625,
+          15149,
+          10198,
+          3634,
+          652,
+          34
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 64,
+        "templates": 143,
+        "nodes": 8881,
+        "levels": [
+          1,
+          79,
+          630,
+          2176,
+          3535,
+          2219,
+          241
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 71,
+        "templates": 172,
+        "nodes": 48559,
+        "levels": [
+          1,
+          93,
+          1022,
+          4622,
+          10823,
+          14570,
+          12320,
+          4885,
+          223
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 72,
+        "templates": 153,
+        "nodes": 12229,
+        "levels": [
+          1,
+          82,
+          789,
+          2399,
+          3972,
+          3405,
+          1379,
+          199,
+          3
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 79,
+        "templates": 200,
+        "nodes": 10364,
+        "levels": [
+          1,
+          102,
+          792,
+          1972,
+          3276,
+          3372,
+          782,
+          59,
+          8
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 80,
+        "templates": 201,
+        "nodes": 6469,
+        "levels": [
+          1,
+          101,
+          775,
+          1494,
+          1929,
+          1685,
+          430,
+          49,
+          5
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 88,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 89,
+        "templates": 192,
+        "nodes": 2753,
+        "levels": [
+          1,
+          100,
+          594,
+          972,
+          744,
+          335,
+          7
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 90,
+        "templates": 177,
+        "nodes": 1422,
+        "levels": [
+          1,
+          93,
+          445,
+          567,
+          282,
+          33,
+          1
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 101,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 102,
+        "templates": 223,
+        "nodes": 2980,
+        "levels": [
+          1,
+          103,
+          610,
+          898,
+          1031,
+          330,
+          7
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 103,
+        "templates": 220,
+        "nodes": 2727,
+        "levels": [
+          1,
+          105,
+          610,
+          860,
+          830,
+          288,
+          33
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 119,
+        "templates": 249,
+        "nodes": 558,
+        "levels": [
+          1,
+          114,
+          390,
+          51,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 120,
+        "templates": 203,
+        "nodes": 346,
+        "levels": [
+          1,
+          94,
+          197,
+          54
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 143,
+        "templates": 221,
+        "nodes": 182,
+        "levels": [
+          1,
+          96,
+          85
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 144,
+        "templates": 237,
+        "nodes": 281,
+        "levels": [
+          1,
+          106,
+          168,
+          6
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 145,
+        "templates": 99,
+        "nodes": 61,
+        "levels": [
+          1,
+          42,
+          18
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 179,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 180,
+        "templates": 301,
+        "nodes": 146,
+        "levels": [
+          1,
+          122,
+          23
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 181,
+        "templates": 223,
+        "nodes": 97,
+        "levels": [
+          1,
+          91,
+          5
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 239,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 240,
+        "templates": 201,
+        "nodes": 87,
+        "levels": [
+          1,
+          69,
+          15,
+          2
+        ],
+        "covers": 2,
+        "orbits": 1
+      },
+      {
+        "a": 241,
+        "templates": 327,
+        "nodes": 114,
+        "levels": [
+          1,
+          111,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 242,
+        "templates": 60,
+        "nodes": 21,
+        "levels": [
+          1,
+          20
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 360,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 361,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 362,
+        "templates": 154,
+        "nodes": 41,
+        "levels": [
+          1,
+          40
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 363,
+        "templates": 74,
+        "nodes": 26,
+        "levels": [
+          1,
+          25
+        ],
+        "covers": 0,
+        "orbits": 0
+      }
+    ],
+    "orbits": 1,
+    "by_pieces": {
+      "3": 1
+    }
+  },
+  "12": {
+    "n": 12,
+    "d": 2,
+    "minimum_from": 1,
+    "classes": 5441,
+    "placements": 2670641,
+    "windows": 27,
+    "exact_minima": 20,
+    "nodes": 116678,
+    "records": [
+      {
+        "a": 71,
+        "templates": 137,
+        "nodes": 75713,
+        "levels": [
+          1,
+          79,
+          909,
+          5008,
+          14697,
+          21980,
+          19501,
+          10755,
+          2573,
+          210
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 77,
+        "templates": 131,
+        "nodes": 2096,
+        "levels": [
+          1,
+          67,
+          356,
+          696,
+          619,
+          320,
+          37
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 78,
+        "templates": 183,
+        "nodes": 11983,
+        "levels": [
+          1,
+          98,
+          1024,
+          4051,
+          5386,
+          1369,
+          54
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 85,
+        "templates": 153,
+        "nodes": 1483,
+        "levels": [
+          1,
+          78,
+          398,
+          636,
+          258,
+          106,
+          6
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 86,
+        "templates": 176,
+        "nodes": 1835,
+        "levels": [
+          1,
+          88,
+          467,
+          897,
+          335,
+          45,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 94,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 95,
+        "templates": 176,
+        "nodes": 16766,
+        "levels": [
+          1,
+          98,
+          944,
+          2446,
+          4880,
+          5731,
+          2344,
+          312,
+          10
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 96,
+        "templates": 51,
+        "nodes": 646,
+        "levels": [
+          1,
+          33,
+          129,
+          195,
+          187,
+          91,
+          10
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 106,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 107,
+        "templates": 174,
+        "nodes": 1317,
+        "levels": [
+          1,
+          92,
+          471,
+          429,
+          190,
+          121,
+          13
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 108,
+        "templates": 60,
+        "nodes": 225,
+        "levels": [
+          1,
+          35,
+          96,
+          55,
+          30,
+          8
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 122,
+        "templates": 193,
+        "nodes": 357,
+        "levels": [
+          1,
+          93,
+          204,
+          55,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 123,
+        "templates": 191,
+        "nodes": 366,
+        "levels": [
+          1,
+          90,
+          233,
+          41,
+          1
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 142,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 143,
+        "templates": 242,
+        "nodes": 2890,
+        "levels": [
+          1,
+          122,
+          668,
+          1046,
+          941,
+          112
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 144,
+        "templates": 76,
+        "nodes": 219,
+        "levels": [
+          1,
+          41,
+          80,
+          63,
+          32,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 171,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 172,
+        "templates": 217,
+        "nodes": 131,
+        "levels": [
+          1,
+          92,
+          38
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 214,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 215,
+        "templates": 339,
+        "nodes": 350,
+        "levels": [
+          1,
+          143,
+          137,
+          67,
+          2
+        ],
+        "covers": 2,
+        "orbits": 1
+      },
+      {
+        "a": 216,
+        "templates": 93,
+        "nodes": 52,
+        "levels": [
+          1,
+          41,
+          10
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 286,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 287,
+        "templates": 315,
+        "nodes": 125,
+        "levels": [
+          1,
+          116,
+          8
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 288,
+        "templates": 107,
+        "nodes": 45,
+        "levels": [
+          1,
+          42,
+          2
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 430,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 431,
+        "templates": 199,
+        "nodes": 54,
+        "levels": [
+          1,
+          53
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 432,
+        "templates": 66,
+        "nodes": 25,
+        "levels": [
+          1,
+          24
+        ],
+        "covers": 0,
+        "orbits": 0
+      }
+    ],
+    "orbits": 1,
+    "by_pieces": {
+      "4": 1
+    }
+  },
+  "13": {
+    "n": 13,
+    "d": 5,
+    "minimum_from": 74,
+    "classes": 7224,
+    "placements": 4168074,
+    "windows": 59,
+    "exact_minima": 48,
+    "nodes": 182632231,
+    "records": [
+      {
+        "a": 74,
+        "templates": 280,
+        "nodes": 460716,
+        "levels": [
+          1,
+          255,
+          4229,
+          31801,
+          110449,
+          144385,
+          110198,
+          51182,
+          8095,
+          121
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 75,
+        "templates": 317,
+        "nodes": 106204654,
+        "levels": [
+          1,
+          285,
+          7957,
+          107528,
+          932197,
+          3849014,
+          11233452,
+          24125811,
+          33584913,
+          24180671,
+          7434843,
+          730989,
+          16969,
+          24
+        ],
+        "covers": 24,
+        "orbits": 2
+      },
+      {
+        "a": 76,
+        "templates": 280,
+        "nodes": 37106069,
+        "levels": [
+          1,
+          255,
+          6732,
+          86711,
+          732936,
+          2887722,
+          7146394,
+          11768781,
+          10465507,
+          3614524,
+          386724,
+          9768,
+          14
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 77,
+        "templates": 203,
+        "nodes": 57215,
+        "levels": [
+          1,
+          185,
+          2823,
+          12501,
+          22375,
+          16471,
+          2765,
+          94
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 81,
+        "templates": 256,
+        "nodes": 2277823,
+        "levels": [
+          1,
+          227,
+          4186,
+          35127,
+          189286,
+          540995,
+          794997,
+          563390,
+          140804,
+          8736,
+          74
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 82,
+        "templates": 301,
+        "nodes": 13891121,
+        "levels": [
+          1,
+          265,
+          6233,
+          61714,
+          367916,
+          1374155,
+          3296091,
+          4825196,
+          3235511,
+          684568,
+          39218,
+          253
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 83,
+        "templates": 320,
+        "nodes": 16110083,
+        "levels": [
+          1,
+          276,
+          6943,
+          77277,
+          516462,
+          1978777,
+          4549623,
+          5615016,
+          2814749,
+          514210,
+          36389,
+          360
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 84,
+        "templates": 127,
+        "nodes": 28025,
+        "levels": [
+          1,
+          111,
+          1079,
+          4510,
+          9185,
+          8607,
+          4074,
+          457,
+          1
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 88,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 89,
+        "templates": 291,
+        "nodes": 364935,
+        "levels": [
+          1,
+          246,
+          3704,
+          21200,
+          72800,
+          128813,
+          107544,
+          29276,
+          1341,
+          10
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 90,
+        "templates": 370,
+        "nodes": 1860805,
+        "levels": [
+          1,
+          318,
+          5983,
+          44489,
+          195386,
+          461833,
+          661326,
+          422133,
+          66673,
+          2663
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 91,
+        "templates": 390,
+        "nodes": 1107465,
+        "levels": [
+          1,
+          333,
+          7869,
+          74017,
+          287275,
+          413199,
+          262740,
+          60004,
+          2003,
+          24
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 92,
+        "templates": 87,
+        "nodes": 1587,
+        "levels": [
+          1,
+          71,
+          362,
+          664,
+          414,
+          75
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 97,
+        "templates": 107,
+        "nodes": 463,
+        "levels": [
+          1,
+          91,
+          248,
+          118,
+          5
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 98,
+        "templates": 332,
+        "nodes": 199837,
+        "levels": [
+          1,
+          287,
+          4222,
+          25314,
+          70247,
+          74478,
+          23359,
+          1926,
+          3
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 99,
+        "templates": 367,
+        "nodes": 1199663,
+        "levels": [
+          1,
+          323,
+          5981,
+          46153,
+          183805,
+          412068,
+          406085,
+          134414,
+          10594,
+          239
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 100,
+        "templates": 323,
+        "nodes": 411918,
+        "levels": [
+          1,
+          286,
+          4960,
+          35402,
+          110119,
+          164306,
+          85406,
+          11223,
+          215
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 109,
+        "templates": 306,
+        "nodes": 15962,
+        "levels": [
+          1,
+          266,
+          2578,
+          6433,
+          5835,
+          841,
+          8
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 110,
+        "templates": 374,
+        "nodes": 369195,
+        "levels": [
+          1,
+          329,
+          5411,
+          31685,
+          103525,
+          153781,
+          70013,
+          4442,
+          8
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 111,
+        "templates": 365,
+        "nodes": 474010,
+        "levels": [
+          1,
+          319,
+          5841,
+          38149,
+          126003,
+          186462,
+          105851,
+          11322,
+          62
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 112,
+        "templates": 321,
+        "nodes": 21793,
+        "levels": [
+          1,
+          281,
+          2705,
+          7189,
+          8910,
+          2613,
+          94
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 122,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 123,
+        "templates": 435,
+        "nodes": 39968,
+        "levels": [
+          1,
+          358,
+          4457,
+          12485,
+          16469,
+          5910,
+          288
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 124,
+        "templates": 403,
+        "nodes": 135869,
+        "levels": [
+          1,
+          334,
+          5084,
+          21634,
+          53811,
+          49171,
+          5739,
+          95
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 125,
+        "templates": 383,
+        "nodes": 83446,
+        "levels": [
+          1,
+          324,
+          4152,
+          16092,
+          36553,
+          24053,
+          2186,
+          85
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 126,
+        "templates": 449,
+        "nodes": 27133,
+        "levels": [
+          1,
+          380,
+          3995,
+          9484,
+          10229,
+          3005,
+          39
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 140,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 141,
+        "templates": 351,
+        "nodes": 4816,
+        "levels": [
+          1,
+          288,
+          1751,
+          1963,
+          760,
+          53
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 142,
+        "templates": 474,
+        "nodes": 49593,
+        "levels": [
+          1,
+          391,
+          5069,
+          17109,
+          22318,
+          4647,
+          58
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 143,
+        "templates": 455,
+        "nodes": 71180,
+        "levels": [
+          1,
+          369,
+          4750,
+          16880,
+          32321,
+          16108,
+          751
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 144,
+        "templates": 361,
+        "nodes": 21341,
+        "levels": [
+          1,
+          294,
+          2742,
+          6594,
+          8587,
+          2939,
+          184
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 164,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 165,
+        "templates": 152,
+        "nodes": 294,
+        "levels": [
+          1,
+          119,
+          143,
+          31
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 166,
+        "templates": 527,
+        "nodes": 7501,
+        "levels": [
+          1,
+          426,
+          2747,
+          3423,
+          904
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 167,
+        "templates": 523,
+        "nodes": 15672,
+        "levels": [
+          1,
+          426,
+          3003,
+          6929,
+          5176,
+          137
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 168,
+        "templates": 422,
+        "nodes": 2950,
+        "levels": [
+          1,
+          343,
+          1281,
+          1213,
+          112
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 169,
+        "templates": 43,
+        "nodes": 42,
+        "levels": [
+          1,
+          36,
+          5
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 198,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 199,
+        "templates": 363,
+        "nodes": 725,
+        "levels": [
+          1,
+          277,
+          441,
+          6
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 200,
+        "templates": 513,
+        "nodes": 1907,
+        "levels": [
+          1,
+          383,
+          1283,
+          240
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 201,
+        "templates": 507,
+        "nodes": 1656,
+        "levels": [
+          1,
+          386,
+          1059,
+          210
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 202,
+        "templates": 469,
+        "nodes": 937,
+        "levels": [
+          1,
+          360,
+          542,
+          34
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 249,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 250,
+        "templates": 394,
+        "nodes": 382,
+        "levels": [
+          1,
+          287,
+          94
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 251,
+        "templates": 747,
+        "nodes": 1151,
+        "levels": [
+          1,
+          517,
+          489,
+          144
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 252,
+        "templates": 624,
+        "nodes": 713,
+        "levels": [
+          1,
+          443,
+          249,
+          20
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 253,
+        "templates": 337,
+        "nodes": 249,
+        "levels": [
+          1,
+          238,
+          10
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 333,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 334,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 335,
+        "templates": 546,
+        "nodes": 360,
+        "levels": [
+          1,
+          343,
+          16
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 336,
+        "templates": 612,
+        "nodes": 408,
+        "levels": [
+          1,
+          385,
+          22
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 337,
+        "templates": 459,
+        "nodes": 308,
+        "levels": [
+          1,
+          297,
+          10
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 338,
+        "templates": 106,
+        "nodes": 75,
+        "levels": [
+          1,
+          70,
+          4
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 502,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 503,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 504,
+        "templates": 0,
+        "nodes": 0,
+        "levels": [],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 505,
+        "templates": 118,
+        "nodes": 57,
+        "levels": [
+          1,
+          56
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 506,
+        "templates": 223,
+        "nodes": 101,
+        "levels": [
+          1,
+          100
+        ],
+        "covers": 0,
+        "orbits": 0
+      },
+      {
+        "a": 507,
+        "templates": 152,
+        "nodes": 58,
+        "levels": [
+          1,
+          57
+        ],
+        "covers": 0,
+        "orbits": 0
+      }
+    ],
+    "orbits": 2,
+    "by_pieces": {
+      "13": 2
+    }
+  }
+}
