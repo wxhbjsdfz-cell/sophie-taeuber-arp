@@ -1,6 +1,6 @@
 # 指定块数的正六边形等面积分割
 
-[中文论文 PDF](paper/perfect-zh.pdf) · [English paper PDF](paper/perfect.pdf) · [LaTeX](paper/) · [整数坐标](data/) · [复算说明](#reproduction)
+[中文论文 PDF](paper/perfect-zh.pdf) · [English paper PDF](paper/perfect.pdf) · [LaTeX](paper/) · [整数坐标](data/) · [离线演示](explorer.html) · [复算说明](#reproduction)
 
 沿三角格线把正六边形分成面积相同、两两不全等的平行四边形。即使允许旋转和镜像，也找不到两个相同的块。
 
@@ -16,6 +16,10 @@
 |---:|---:|---|---|
 | 153 | 20,797,335,616,539,201,551,424,552,960,000 | [k=51](data/hex-k51.json) | [SVG](figures/hex-k51.svg) |
 | 159 | 372,202,871,040,000 | [k=53](data/hex-k53.json) | [SVG](figures/hex-k53.svg) |
+
+## 交互查看
+
+下载仓库后直接用浏览器打开 [explorer.html](explorer.html)。可输入 51 到 1601 之间的任意整数 $k$，切换六边形和正方形，放大所选块，调整条带摆放并导出 SVG 或完整整数坐标。点击某块即可同时看到它在两幅图中的位置。展开页面下方的核验说明可取得当前摆法的 Python 复算命令。演示范围是界面选择，一般定理适用于所有 $k\ge51$。
 
 ## 一族切法有多大
 
@@ -55,6 +59,12 @@ make lean
 - [recipes.py](code/recipes.py) searches for a small common side among a restricted set of one- and two-column plans. The resulting [table](data/recipes.csv) gives 66 alternatives to the short formulas in Section 3. No claim of a globally minimal side is made.
 - [Examples.lean](checks/Examples.lean) has nine kernel checks with no axioms, tested with Lean 4.33.1 and its standard library. The optional Lean target first compares the embedded data to the integer certificates. The geometry and general results are mathematical proofs in the paper.
 - The optional targets **make figures** and **make paper** use Matplotlib 3.11.2 and Tectonic 0.17.0 respectively. The latter writes both preprints under **build/typeset**.
+
+### Offline explorer
+
+Open [explorer.html](explorer.html) in a browser after downloading the repository. It constructs each tiling locally with [JavaScript BigInt](code/integer.js), starting from the universal grid in equation (2) and removing the common divisor. Select a piece, zoom in, follow it between a square and the hexagon, rearrange strips and download exact JSON or SVG. Numbers are rounded only for drawing and compact display. The expandable panel shows the exact values and a matching Python command.
+
+Run **make explorer** to regenerate the standalone HTML. The optional **make explorer-test** target uses Node.js (tested with 24.22.3) to compare 81 complete coordinate files with the Python fraction-based algorithm by SHA-256 and test four bad inputs.
 
 ### Generate and check a hexagon
 

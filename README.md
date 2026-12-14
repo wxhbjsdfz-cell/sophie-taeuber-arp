@@ -23,7 +23,7 @@
 
 <p align="center"><img src="perfect-parallelograms/figures/hex-k53.png" alt="159 个面积完全相等的不同平行四边形" width="475"></p>
 
-[构造、证明与复算](perfect-parallelograms/) · [153 块坐标](perfect-parallelograms/data/hex-k51.json) · [159 块坐标](perfect-parallelograms/data/hex-k53.json)
+[构造、证明与复算](perfect-parallelograms/) · [离线交互演示](perfect-parallelograms/explorer.html) · [153 块坐标](perfect-parallelograms/data/hex-k51.json) · [159 块坐标](perfect-parallelograms/data/hex-k53.json)
 
 [Érika Roldán 的预印本](https://arxiv.org/abs/2612.12915v1)提出完美分割的存在性问题。允许一般凸块时，已有 [32 块构造](https://github.com/FlareZ123/sniper/blob/867643069d9c389db74d6753e8100f69f711cf66/problems/sophie-taeuber-arp-perfect-partitions/im-results/perfect-32-piece-agent113.md)。第二篇研究平行四边形的指定块数和同一边长上形状不重复的多组切法，引用了已有的三正方形转化与 24 块正方形分割。
 

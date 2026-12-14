@@ -2,7 +2,7 @@ PYTHON ?= python3
 LEAN ?= lean
 TECTONIC ?= tectonic
 
-.PHONY: check lean figures paper recipes
+.PHONY: check lean figures paper recipes explorer explorer-test
 check:
 	$(PYTHON) checks/check.py
 	$(PYTHON) checks/lean_input.py --check
@@ -11,6 +11,7 @@ check:
 	$(PYTHON) checks/families.py
 	$(PYTHON) checks/tests.py
 	$(PYTHON) checks/paper.py
+	$(PYTHON) code/explorer.py --check
 
 lean:
 	$(PYTHON) checks/lean_input.py --check
@@ -28,3 +29,10 @@ paper:
 	mkdir -p build/typeset
 	cd paper && $(TECTONIC) --keep-logs --outdir ../build/typeset perfect.tex
 	cd paper && $(TECTONIC) --keep-logs --outdir ../build/typeset perfect-zh.tex
+
+explorer:
+	$(PYTHON) code/explorer.py
+
+explorer-test:
+	$(PYTHON) code/explorer.py --check
+	$(PYTHON) checks/explorer.py

@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>等面积分割 · 正六边形</title>
+<style>
+:root{--ink:#132f42;--muted:#516a74;--teal:#006664;--line:#cddbd9;--bg:#f4f6f3;--paper:#fff;--red:#b63d25;--accent:#e4f2ef}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);margin:0;font:15px/1.55 system-ui,-apple-system,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1260px;margin:auto;padding:0 34px 22px}
+header,nav,.row,.mark,.controls,.heading,.buttons,.tabs,footer{display:flex;align-items:center;gap:10px}
+header,.row,.heading,footer{justify-content:space-between}
+header{border-bottom:1px solid var(--line);min-height:66px}
+.mark{gap:10px;font-size:13px;letter-spacing:.08em;font-weight:700;color:var(--teal)}
+.mark svg{width:31px;height:33px}
+nav{font-size:14px;gap:18px}
+a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+button,input,select{background:var(--paper);color:var(--ink);border:1px solid #b6ccc7;min-height:36px;border-radius:6px;padding:5px 11px;font:inherit;line-height:1.25}
+button,select{cursor:pointer}
+button:hover,input:hover,select:hover{border-color:var(--teal);color:var(--teal)}
+button:disabled{opacity:.5;cursor:wait}
+:focus-visible{outline:3px solid #146799;outline-offset:3px}
+#lang{font-size:13px;background:transparent;min-height:30px}
+.heading{margin:22px 0 20px;gap:18px;flex-wrap:wrap}
+h1{font-size:clamp(25px,3vw,36px);letter-spacing:.01em;line-height:1.24;margin:0 0 7px;font-weight:730}
+p{margin:0;color:var(--muted)}
+.controls{gap:8px;flex-wrap:wrap;font-size:14px}
+.controls label{color:var(--muted);font-size:13px}
+.controls input{width:87px;font-weight:700;color:var(--teal);font-size:16px}
+#apply{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
+#apply:hover{background:#054e50}
+#k{width:86px}
+#example{max-width:175px}
+.layout{display:grid;grid-template-columns:minmax(0,1.64fr) minmax(350px,1fr);background:var(--paper);border:1px solid var(--line);border-radius:13px;overflow:hidden}
+figure{margin:0;padding:19px 22px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+figure .row{flex-wrap:wrap;font-size:13px}
+.tabs{padding:3px;background:#edf3f2;border-radius:7px;gap:2px}
+.tabs button{color:var(--muted);background:transparent;border:none;min-height:29px;padding-inline:10px}
+.tabs button[aria-pressed=true]{background:white;color:var(--teal);font-weight:650;box-shadow:0 1px 3px #132f4222}
+.buttons{gap:6px}
+.buttons button{min-height:33px;padding-inline:9px;font-size:13px}
+#canvas{width:100%;height:clamp(385px,57vh,620px);display:block;margin:10px 0;align-self:center;overflow:visible}
+svg .tile{cursor:crosshair}
+#canvas{overflow:hidden}
+.lower{border-top:1px solid var(--line);padding-top:12px;display:flex;align-items:center;gap:16px;justify-content:space-between}
+.lower figcaption{border:0;padding:0}
+.zoom{flex:none;gap:1px;border:1px solid var(--line);border-radius:6px}
+.zoom button{padding-inline:7px;border:0;min-height:30px}
+.zoom button:disabled{cursor:default}
+#zoomReset{min-width:40px;font-variant-numeric:tabular-nums;font-size:12px;color:var(--teal)}
+#zoomOut,#zoomIn{font-size:18px}
+@media(max-width:500px){.lower{flex-direction:column-reverse;gap:10px;align-items:stretch}.zoom{align-self:flex-end}}
+svg .outline,svg .highlight{pointer-events:none}
+figcaption{font-size:13px;line-height:1.7;color:var(--muted);border-top:1px solid var(--line);padding-top:13px}
+aside{border-left:1px solid var(--line);padding:22px 23px;min-width:0}
+.stat{display:flex;flex-direction:column}
+.stats{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap;padding-bottom:15px;border-bottom:1px solid var(--line)}
+small,.stat span,.mini label{font-size:13px;color:var(--muted)}
+.stat b{font-size:clamp(23px,2.5vw,31px);line-height:1.35;font-weight:650}
+#zero{color:var(--teal)}
+h2{font-size:16px;margin:0}
+aside .row{margin:16px 0 9px;gap:6px}
+#checks{font-size:12px;color:var(--teal)}
+#minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin:12px 0 8px}
+.mini{min-width:0;display:flex;flex-direction:column;gap:6px;text-align:center}
+.mini svg{display:block;width:100%;aspect-ratio:1;overflow:visible}
+.mini button{font-size:13px;line-height:1.35;border-color:transparent;background:#f3f6f5;padding:3px 2px;min-height:29px}
+.mini button[aria-pressed=true]{color:var(--teal);font-weight:650;background:var(--accent);border-color:#aad1c9}
+.mini label{font:12px ui-monospace,Menlo,monospace;white-space:nowrap}
+#legend{font-size:12px;margin-bottom:16px}
+.detail{background:#f3f7f6;border-radius:7px;border-left:3px solid var(--red);padding:12px 14px}
+.detail .row{margin:0 0 9px;flex-wrap:wrap}
+#active{color:#9e351f;font-size:15px}
+.detail button{font-size:17px;min-height:29px;line-height:1;padding:4px 8px}
+.numbers{margin-top:12px;display:grid;gap:8px}
+code{display:block;line-height:1.45;font:14px/1.48 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;margin-top:2px}
+details{border-top:1px solid var(--line);padding:13px 0 0;margin-top:16px;color:var(--muted);font-size:14px;line-height:1.7}
+summary{cursor:pointer;color:var(--teal)}
+details p,details code{margin:9px 0}
+details code{color:var(--ink)}
+footer{font-size:13px;color:var(--muted);flex-wrap:wrap;margin-top:14px}
+#status:empty{display:none}
+#status{padding-bottom:10px;color:var(--teal)}
+@media(max-width:1000px){main{padding-inline:19px}.layout{grid-template-columns:minmax(0,1.4fr) minmax(325px,1fr)}aside{padding:16px}figure{padding:15px}.brand{display:none}#canvas{height:clamp(355px,51vh,530px)}}
+@media(max-width:765px){main{padding-inline:13px}.layout{display:flex;flex-direction:column}aside{border:0;border-top:1px solid var(--line);padding:17px 16px}header{min-height:57px}.heading{gap:12px;margin:18px 0 14px}.heading p{font-size:14px}#canvas{height:auto;aspect-ratio:840/736;max-height:600px;margin:15px 0}figure{padding:13px}nav{gap:10px}.mark{font-size:12px}.mark svg{width:27px;height:29px}#lang{padding:5px 8px}.buttons button{min-height:32px}#minis{gap:8px}.stat b{font-size:25px}.controls{gap:6px}.controls input{width:77px}#example{max-width:140px}.detail,aside{min-width:0}}
+@media(max-width:420px){.mark{gap:6px}.mark svg{width:23px}nav{font-size:12px}.buttons{gap:5px}.tabs button,.buttons button{padding:5px 7px}.controls label{font-size:12px}#k{width:72px}#example{max-width:115px}.heading{gap:10px}aside{padding:13px}.mini label{font-size:11px}.row h2{font-size:15px}figure .row{gap:8px}}
+@media print{body{background:white}main{padding:0}nav,.controls,.buttons,.tabs,details,footer,#status{display:none}#canvas{max-height:420px}.layout{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M1 20 10.5 3.55H29.5L39 20 29.5 36.45H10.5Z" fill="#bdd6ed"/><path d="M10.5 3.55H29.5L39 20 20 20Z" fill="#6fbdb5"/><path d="M39 20 29.5 36.45H10.5L20 20Z" fill="#eab269"/><path d="M1 20 10.5 3.55H29.5L39 20 29.5 36.45H10.5ZM10.5 3.55 20 20 39 20M10.5 36.45 20 20" stroke="#173b46" stroke-width="1.5" fill="none" stroke-linejoin="round"/></svg>3k <span class="brand"> / &nbsp; SOPHIE TAEUBER-ARP</span></div>
+<nav><a id="paper" href="paper/perfect-zh.pdf"></a><button type="button" id="lang">English</button></nav>
+</header>
+<div class="heading">
+<div><h1 id="title"></h1><p id="sub"></p></div>
+<form class="controls" id="form">
+<label id="kLabel" for="k"></label><input id="k" name="k" type="number" step="1" min="51" max="1601" value="53" inputmode="numeric" required>
+<button type="submit" id="apply"></button>
+<select id="example"></select>
+</form>
+</div>
+<p id="status" role="status"></p>
+<section class="layout">
+<figure>
+<div class="row">
+<div class="tabs"><button id="hex" aria-pressed="true"></button><button id="square" aria-pressed="false"></button></div>
+<div class="buttons"><button id="shuffle"></button><button id="reset"></button><button id="svg">SVG ↓</button><button id="json">JSON ↓</button></div>
+</div>
+<svg id="canvas" xmlns="http://www.w3.org/2000/svg" viewBox="-425 -368 850 736" role="img"></svg>
+<div class="lower"><figcaption id="caption"></figcaption>
+<div class="buttons zoom"><button id="zoomOut">−</button><button id="zoomReset">1×</button><button id="zoomIn">+</button></div></div>
+</figure>
+<aside>
+<div class="stats" aria-live="polite">
+<div class="stat"><span id="countLabel"></span><b id="count"></b></div>
+<div class="stat"><span id="distinctLabel"></span><b id="distinct"></b></div>
+<div class="stat"><span id="defectLabel"></span><b id="zero">0</b></div>
+</div>
+<div class="row"><h2 id="three"></h2><span id="checks"></span></div>
+<div id="minis"></div>
+<p id="legend"></p>
+<div class="detail">
+<div class="row"><b id="active"></b><div class="buttons"><button id="prev">←</button><button id="next">→</button></div></div>
+<small id="dimsLabel"></small><code id="dims"></code>
+</div>
+<div class="numbers">
+<div><small id="sideLabel"></small><code id="side"></code></div>
+<div><small id="areaLabel"></small><code id="area"></code></div>
+</div>
+</aside>
+</section>
+<details id="math"><summary id="why"></summary><p id="proof"></p><p id="precision"></p>
+<small id="fullLabel"></small><code id="full"></code><small id="commandLabel"></small><code id="command"></code>
+</details>
+<footer><span id="credit"></span><a href="README.md" id="docs"></a></footer>
+</main>
+<!--
+The seed of the 24-rectangle construction is by platers and contributors.
+MIT License
+
+Copyright (c) 2026 platers and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+<script>
+/* Integer implementation of Sections 1–3. See data/SEED-LICENSE.txt. */
+"use strict";
+const Tiles = (() => {
+  function need(ok, message) {
+    if (!ok) throw new Error(message);
+  }
+  function gcd(x, y) {
+    while (y) [x, y] = [y, x % y];
+    return x;
+  }
+  function div(x, y) {
+    need(x % y === 0n, "Nonintegral step");
+    return x / y;
+  }
+  function plan(k, data) {
+    need(Number.isSafeInteger(k) && k >= 51, "Invalid k");
+    if (k < 117) return data.small[k - 51];
+    if (k % 2 === 0) {
+      const z = (k === 412 || k === 414) ? 20 : 0;
+      return [27, 29, 31].map(a => [a + z, k - a - z]);
+    }
+    const z = (k === 449 || k === 451 || (781 <= k && k <= 1521)) ? 20 : 0;
+    return [[27,37],[31,35],[29,39]].map(([a,b]) => [a + z, b + z, k - a - b - 2*z]);
+  }
+  function create(k, data, flips = 0n) {
+    const columns = plan(k, data);
+    let lcm = 1n;
+    const K = BigInt(k), base = 4435200n;
+    for (let i = 2n; i <= K; i++) lcm = lcm / gcd(lcm, i) * i;
+    const grid = base * K * (1n << K) * lcm * lcm;
+    let divisor = grid;
+    function rect(x, y, w, h) {
+      // The common divisor of all lengths divides every translated offset.
+      divisor = gcd(gcd(divisor, w), h);
+      return [x, y, w, h];
+    }
+    const squares = columns.map(parts => {
+      const pieces = [];
+      let start = 0n;
+      for (const label of parts) {
+        const count = BigInt(Math.abs(label));
+        const full = div(grid * count, K);
+        let W = full, H = grid, x0 = start, y0 = 0n, tr = label > 0;
+        for (let j = count; j > 24n; j--) {
+          const side = flips & 1n;
+          flips >>= 1n;
+          if (tr) {
+            const strip = div(H, j);
+            H -= strip;
+            pieces.push(rect(x0, side ? y0 : y0 + H, W, strip));
+            if (side) y0 += strip;
+          } else {
+            const strip = div(W, j);
+            W -= strip;
+            pieces.push(rect(side ? x0 : x0 + W, y0, strip, H));
+            if (side) x0 += strip;
+          }
+          tr = !tr;
+        }
+        const sx = div(W, base), sy = div(H, base);
+        for (const row of data.seed) {
+          let [x, y, w, h] = row.map(BigInt);
+          if (tr) [x, y, w, h] = [y, x, h, w];
+          pieces.push(rect(x0 + x * sx, y0 + y * sy, w * sx, h * sy));
+        }
+        start += full;
+      }
+      need(start === grid, "Columns do not close");
+      return pieces;
+    });
+    need(flips === 0n, "Flip index out of range");
+    const side = div(grid, divisor);
+    for (const board of squares)
+      for (const r of board)
+        for (let i = 0; i < 4; i++) r[i] = div(r[i], divisor);
+    return {k, side, columns, triangle_area: div(2n * side * side, K), squares};
+  }
+  function check(cert) {
+    const {k, side: n, squares, triangle_area: area} = cert;
+    const seen = new Set();
+    need(n > 0n && squares.length === 3 && area * BigInt(k) === 2n * n * n, "Grid size");
+    for (const board of squares) {
+      need(board.length === k, "Tile count");
+      const events = [];
+      for (const r of board) {
+        const [x,y,w,h] = r;
+        need(w > 0n && h > 0n && x >= 0n && y >= 0n && x+w <= n && y+h <= n, "Bounds");
+        need(2n*w*h === area, "Area");
+        // Equal products make the smaller side a complete key.
+        const key = w < h ? w : h;
+        need(!seen.has(key), "Repeated shape");
+        seen.add(key);
+        events.push([x,1,r,y,y+h], [x+w,-1,r]);
+      }
+      events.sort((a,b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1]-b[1]);
+      const active = new Map();
+      for (const [x, sign, rect, low, high] of events) {
+        if (sign === -1) need(active.delete(rect), "Event order");
+        else {
+          for (const other of active.values())
+            need(high <= other[0] || low >= other[1], "Overlap");
+          active.set(rect, [low, high]);
+        }
+      }
+      need(!active.size, "Sweep incomplete");
+    }
+    return seen.size;
+  }
+  function json(cert) {
+    // A bare decimal string in the JSON file avoids rounding through Number.
+    const {k, side, columns, triangle_area, squares} = cert;
+    const rows = squares.map(board => "[" + board.map(r => "[" + r.join(",") + "]").join(",") + "]");
+    return '{"k":'+k+',"side":'+side+',"columns":'+JSON.stringify(columns)+
+           ',"triangle_area":'+triangle_area+',"squares":['+rows.join(",")+']}\n';
+  }
+  return {create, plan, check, json};
+})();
+if (typeof module !== "undefined" && module.exports) module.exports = Tiles;
+const DATA = {"seed":[[0,0,211200,3880800],[211200,0,352000,2328480],[563200,0,3872000,211680],[563200,211680,387200,2116800],[950400,211680,3484800,235200],[950400,446880,435600,1881600],[1386000,446880,3049200,268800],[1386000,715680,508200,1612800],[1894200,715680,2117500,387072],[4011700,715680,423500,1935360],[1894200,1102752,1588125,516096],[3482325,1102752,529375,1548288],[1894200,1618848,1155000,709632],[3049200,1618848,433125,1892352],[211200,2328480,528000,1552320],[739200,2328480,1848000,443520],[2587200,2328480,462000,1774080],[3482325,2651040,952875,860160],[739200,2772000,739200,1108800],[1478400,2772000,492800,1663200],[1971200,2772000,616000,1330560],[3049200,3511200,1386000,591360],[0,3880800,1478400,554400],[1971200,4102560,2464000,332640]],"small":[[[24,27],[25,26],[51]],[[24,28],[25,27],[52]],[[26,27],[-24,-29],[24,29]],[[26,28],[-24,30],[54]],[[27,28],[24,31],[26,29]],[[26,30],[27,29],[24,-32]],[[27,30],[28,29],[26,31]],[[28,30],[27,31],[25,-33]],[[29,30],[28,31],[26,-33]],[[28,32],[27,33],[25,-35]],[[30,31],[29,32],[25,-36]],[[30,32],[26,-36],[28,34]],[[30,-33],[28,35],[26,37]],[[27,-37],[26,38],[24,40]],[[32,33],[30,35],[28,-37]],[[31,35],[29,37],[26,-40]],[[33,34],[32,35],[30,37]],[[32,36],[33,35],[30,-38]],[[33,36],[32,37],[29,-40]],[[33,37],[30,-40],[32,38]],[[35,36],[33,-38],[32,39]],[[35,37],[31,-41],[34,38]],[[36,37],[35,38],[33,-40]],[[35,39],[36,38],[33,-41]],[[36,39],[37,38],[33,-42]],[[36,40],[37,39],[35,41]],[[38,39],[37,40],[36,41]],[[38,40],[37,41],[36,42]],[[39,40],[38,41],[36,-43]],[[37,-43],[39,41],[36,44]],[[40,41],[39,42],[37,-44]],[[40,42],[39,43],[37,-45]],[[41,42],[40,43],[38,-45]],[[40,44],[38,-46],[37,47]],[[42,43],[41,44],[38,-47]],[[41,45],[42,44],[39,-47]],[[43,44],[39,-48],[41,46]],[[41,47],[37,-51],[39,49]],[[40,49],[41,48],[38,-51]],[[42,-48],[41,49],[39,51]],[[44,-47],[42,49],[40,51]],[[44,48],[41,-51],[40,52]],[[46,47],[44,49],[45,48]],[[45,49],[44,50],[46,48]],[[46,-49],[44,51],[45,50]],[[44,-52],[42,54],[40,56]],[[48,49],[45,-52],[47,50]],[[48,50],[47,51],[45,-53]],[[48,51],[49,50],[46,-53]],[[49,51],[45,-55],[47,53]],[[50,51],[49,52],[47,-54]],[[50,52],[47,-55],[49,53]],[[51,52],[50,53],[48,-55]],[[50,54],[51,53],[47,-57]],[[51,-54],[49,56],[48,57]],[[52,54],[51,55],[50,56]],[[53,54],[51,-56],[50,57]],[[51,-57],[53,55],[50,58]],[[54,55],[51,-58],[53,56]],[[53,57],[54,56],[51,-59]],[[54,57],[53,58],[55,56]],[[55,57],[51,-61],[53,59]],[[56,57],[55,58],[53,-60]],[[56,58],[53,-61],[55,59]],[[57,58],[54,-61],[56,59]],[[57,59],[56,60],[53,-63]]]};
+const $ = key => document.getElementById(key);
+let zoom = 1, english = false, squareMode = false, selected = 0, cert, k, count, mask = 0n, iteration = 0;
+const tr = (zh, en) => english ? en : zh;
+const ink = "#122f41";
+const palette = [
+  ["#d6efec","#51aba6","#a2d5ce","#e7f6ee","#82c4bd","#c3e6dd"],
+  ["#e1eaf6","#a3bce1","#c4d8eb","#86add7","#b7c8e2","#d1e1f1"],
+  ["#f8d9af","#ebb069","#fbe8d6","#f6ca8d","#f8dfbd","#f3bf83"]
+];
+const label = i => "ABC"[i];
+const partName = i => label(Math.floor(i/k)) + " · " + (i%k+1);
+function text(key, zh, en) { $(key).textContent = tr(zh,en); }
+function labels() {
+  document.documentElement.lang = tr("zh-Hans","en");
+  text("paper","论文 PDF","Paper PDF");
+  $("paper").href = "paper/perfect"+tr("-zh","")+".pdf";
+  text("lang","English","中文");
+  text("title","正六边形等面积分割","Equal-area hexagon partitions");
+  document.title = $("title").textContent;
+  text("sub","每个正方形切成 k 块，再把三张切法拼成一个正六边形。","Cut each square into k rectangles. Map the three squares to a single hexagon.");
+  text("kLabel","每张块数 k","Tiles per square k");
+  text("apply","生成","Build");
+  $("example").setAttribute("aria-label",tr("选取示例","Presets"));
+  $("example").innerHTML = '<option value="">'+tr("选取示例","Presets")+'</option>'+
+      [51,53,117,412,449,1009,1601].map(t => '<option value="'+t+'">'+(3*t)+' '+tr("块","tiles")+'</option>').join("");
+  text("hex","六边形","Hexagon"); text("square","正方形","Square");
+  text("shuffle","换个摆法","Rearrange"); text("reset","还原","Reset");
+  text("countLabel","总块数","Tiles"); text("distinctLabel","不同形状","Shapes");
+  text("defectLabel","面积差","Spread"); text("three","对应的三个正方形","Three square tilings");
+  text("checks","✓ 整数核验通过","✓ Integer checks");
+  text("legend","各图下方是带符号的列号。负号表示省去转置。","Below each square are its column labels. A minus sign skips transposition.");
+  text("dimsLabel","所选块的两条边长","Side lengths of this tile");
+  text("sideLabel","正六边形边长 n","Hexagon side n");
+  text("areaLabel","每块面积 · 单位三角形数","Area per tile in unit triangles");
+  text("why","怎样验证这张图？查看精确整数和复算命令","How to verify this picture and read the full integers");
+  text("proof","程序先用整数检查三张正方形内的边界、面积和重叠。每张的矩形面积之和等于正方形面积。因为面积相等，只需比较较短的边长，就能检出所有全等形状。每个矩形映成一个锐角为 60° 的平行四边形，面积为两边长乘积的两倍。详见论文第 1 至 3 节。","Each square passes exact integer bounds, area and overlap checks. The rectangles have the total area of the square. At equal area the shorter side identifies the unordered dimensions. Each rectangle maps to a 60° parallelogram with twice the product of its sides in triangular units. See Sections 1–3.");
+  text("precision","为了便于浏览，这里可选 51 ≤ k ≤ 1601。图形位置按屏幕精度显示，尺寸和导出的 JSON 保留完整整数。Python 程序支持更大的 k。下载图片或数据无需联网。","The viewer accepts 51 ≤ k ≤ 1601. Graphics are rounded for display. The calculations and JSON retain exact integers. Use Python for larger k. Downloads work offline.");
+  text("fullLabel","边长 n、每块面积、所选块尺寸","Side n, tile area, selected dimensions");
+  text("commandLabel","在本目录运行","Run in this directory");
+  text("credit","起始分割来自 platers 等人 · AI 辅助研究预印本","Seed by platers and contributors · AI-assisted preprint");
+  text("docs","复算说明和来源","Reproduction and sources");
+  $("prev").setAttribute("aria-label",tr("上一块","Previous tile"));
+  $("next").setAttribute("aria-label",tr("下一块","Next tile"));
+  for (const [which,zh,en] of [["zoomOut","缩小","Zoom out"],["zoomIn","放大所选块","Zoom to selected tile"],["zoomReset","显示全图","Show all"]]) {
+    $(which).title = tr(zh,en);
+    $(which).setAttribute("aria-label",tr(zh,en));
+  }
+  $("svg").title = tr("下载当前几何图","Save this diagram");
+  $("json").title = tr("下载整数坐标","Save exact coordinates");
+  $("k").title = "51 ≤ k ≤ 1601";
+}
+
+// Only the drawing routine converts the normalized coordinates to Number.
+function unit(x) { return Number((x * 1000000000000n) / cert.side) / 1e12; }
+const directions = [[1,0],[-.5,-Math.sqrt(3)/2],[-.5,Math.sqrt(3)/2]];
+function points(board, bounds, flat) {
+  const [x,y,w,h] = bounds;
+  const u = directions[board], v = directions[(board+1)%3];
+  const x1 = unit(x), x2 = unit(x+w), y1 = unit(y), y2 = unit(y+h);
+  return [[x1,y1],[x2,y1],[x2,y2],[x1,y2]].map(([a,b]) => {
+    const p = flat ? [700*a, 700*(1-b)] : [405*(a*u[0]+b*v[0]), 405*(a*u[1]+b*v[1])];
+    return p.map(z => z.toFixed(5)).join(",");
+  }).join(" ");
+}
+function polygon(board, i, flat) {
+  const j = board * k + i, color = palette[board][(5*i + Math.floor(i/7)) % 6];
+  const pts = points(board,cert.squares[board][i],flat);
+  return '<polygon class="tile" data-id="'+j+'" fill="'+color+'" points="'+pts+'"/>';
+}
+function draw(svg, groups, flat, tiny) {
+  const line = Math.max(.085,Math.min(1,95/k)) * (tiny ? 2.9 : (flat ? 1.08 : .84));
+  const unitBoard = [0n,0n,cert.side,cert.side];
+  svg.setAttribute("viewBox",flat ? "-6 -6 712 712" : "-425 -368 850 736");
+  const content = groups.map(g => cert.squares[g].map((_,i)=>polygon(g,i,flat)).join("")).join("");
+  const frame = groups.map(g=>'<polygon points="'+points(g,unitBoard,flat)+'"/>').join("");
+  svg.innerHTML = '<g stroke="'+ink+'" stroke-linejoin="round" stroke-width="'+line+'">'+content+'</g>'+
+    '<g class="outline" stroke="'+ink+'" fill="none" stroke-linejoin="round" stroke-width="'+(tiny?6:2.5)+'">'+frame+'</g>'+
+    '<polygon class="highlight" stroke-linejoin="round" stroke="#8f241a" fill="#d95737" stroke-width="'+(tiny?5:1.85)+'" points=""/>';
+}
+function compact(value) {
+  const s = String(value);
+  return s.length <= 38 ? s : s.slice(0,13)+"…"+s.slice(-9)+tr("（"+s.length+" 位）"," ("+s.length+" digits)");
+}
+const fullBox = () => squareMode ? [-6,-6,712,712] : [-425,-368,850,736];
+function focusView(value) {
+  zoom = Math.max(1,Math.min(64,value));
+  const [x,y,w,h] = fullBox();
+  const target = $("canvas").querySelector(".highlight").getBBox();
+  const cx = target.x + target.width/2, cy = target.y + target.height/2;
+  const x0 = Math.min(x+w-w/zoom,Math.max(x, cx-w/(2*zoom)));
+  const y0 = Math.min(y+h-h/zoom,Math.max(y, cy-h/(2*zoom)));
+  $("canvas").setAttribute("viewBox",[x0,y0,w/zoom,h/zoom].join(" "));
+  $("zoomReset").textContent = zoom+"×";
+  $("zoomOut").disabled = zoom === 1;
+  $("zoomIn").disabled = zoom === 64;
+}
+function selectedInfo() {
+  const g = Math.floor(selected/k), j = selected%k;
+  const [x,y,w,h] = cert.squares[g][j];
+  text("active","分块 "+partName(selected),"Tile "+partName(selected));
+  $("dims").textContent = compact(w)+" × "+compact(h);
+  $("dims").title = w+" × "+h;
+  $("full").textContent = "n = "+cert.side+"\nA = "+cert.triangle_area+"\n(w, h) = ("+w+", "+h+")\n(x, y) = ("+x+", "+y+")";
+  $("full").style.whiteSpace = "pre-wrap";
+  for (const svg of document.querySelectorAll(".layout svg")) {
+    const tile = svg.querySelector('[data-id="'+selected+'"]');
+    svg.querySelector(".highlight").setAttribute("points",tile ? tile.getAttribute("points") : "");
+  }
+  for (const button of $("minis").querySelectorAll("button"))
+    button.setAttribute("aria-pressed",String(+button.dataset.group === g));
+  text("square","正方形 "+label(g),"Square "+label(g));
+  focusView(zoom);
+}
+function drawMain() {
+  const g = Math.floor(selected/k);
+  $("hex").setAttribute("aria-pressed", String(!squareMode));
+  $("square").setAttribute("aria-pressed", String(squareMode));
+  draw($("canvas"), squareMode ? [g] : [0,1,2], squareMode, false);
+  $("canvas").setAttribute("aria-label",squareMode ?
+     tr("正方形 ","Square ")+label(g) : tr("等面积正六边形分割","Perfect hexagon partition"));
+  text("caption",squareMode ?
+     "这是正方形 "+label(g)+"。点击任一块，再切回六边形，即可看到它在菱形中的位置。":"点选大图或小图中的任一块，红色会标出对应位置。用左右方向键可逐块查看。",
+     squareMode ? "Square "+label(g)+". Select any rectangle, then switch to the hexagon to see its image." :
+     "Select a tile on either diagram to see it in red on both. Use the left and right arrows to step through the pieces.");
+}
+function select(id) {
+  const old = Math.floor(selected/k);
+  selected = (id + 3*k) % (3*k);
+  if (squareMode && Math.floor(selected/k) !== old) drawMain();
+  selectedInfo();
+}
+function display() {
+  $("count").textContent = 3*k;
+  $("distinct").textContent = count;
+  $("side").textContent = compact(cert.side);
+  $("side").title = String(cert.side);
+  $("area").textContent = compact(cert.triangle_area);
+  $("area").title = String(cert.triangle_area);
+  $("command").textContent = "python3 code/construct.py "+k+
+    (mask ? " --flips 0x"+mask.toString(16) : "")+" --out build/k"+k+".json\npython3 checks/check.py build/k"+k+".json";
+  $("command").style.whiteSpace = "pre-wrap";
+  $("minis").replaceChildren();
+  for (let i=0; i<3; i++) {
+    const div = document.createElement("div");
+    div.className = "mini";
+    div.innerHTML = '<svg role="img" aria-label="'+tr("正方形 ","Square ")+label(i)+'"></svg><button data-group="'+i+'">'+
+      label(i)+'</button><label>'+cert.columns[i].join(" · ").replaceAll("-","−")+'</label>';
+    $("minis").appendChild(div);
+    draw(div.querySelector("svg"), [i], true, true);
+    div.querySelector("button").onclick = () => {
+      selected = i*k + selected%k;
+      squareMode = true; drawMain(); selectedInfo();
+    };
+  }
+  drawMain();
+  selectedInfo();
+}
+function variations(value, round) {
+  if (round === 0) return 0n;
+  const bits = 3*value - 24*Tiles.plan(value,DATA).flat().length;
+  let x = (Math.imul(round, 2654435761) ^ value) >>> 0, result = 0n;
+  for (let i=0; i<bits; i+=32) {
+    x ^= x << 13; x ^= x >>> 17; x ^= x << 5;
+    result = (result << 32n) + BigInt(x >>> 0);
+  }
+  return result & ((1n << BigInt(bits))-1n);
+}
+function build(value, round) {
+  const nextMask = variations(value,round);
+  const nextCert = Tiles.create(value, DATA, nextMask);
+  const verified = Tiles.check(nextCert);
+  if (value !== k) { selected = 0; zoom = 1; }
+  k = value;
+  iteration = round;
+  mask = nextMask;
+  count = verified;
+  cert = nextCert;
+  $("k").value = String(k);
+  $("example").value = "";
+  display();
+}
+function schedule(value, round) {
+  if (!Number.isInteger(value) || value < 51 || value > 1601) return;
+  const controls = Array.from(document.querySelectorAll("button, input, select"));
+  for (const control of controls) control.disabled = true;
+  text("status","正在构造并逐块核验…","Constructing and checking all tiles…");
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    try { build(value, round); $("status").textContent = ""; }
+    catch (err) { $("status").textContent = tr("构造失败 · ","Check failed · ")+err.message; }
+    finally { for (const control of controls) control.disabled = false; focusView(zoom); }
+  }));
+}
+function download(textData, type, name) {
+  const a = document.createElement("a");
+  const url = URL.createObjectURL(new Blob([textData], {type}));
+  a.href = url; a.download = name;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(()=> URL.revokeObjectURL(url), 30000);
+}
+$("svg").onclick=()=>{
+  const copy = $("canvas").cloneNode(true);
+  copy.querySelector(".highlight").remove();
+  copy.removeAttribute("id");
+  copy.setAttribute("viewBox",fullBox().join(" "));
+  copy.setAttribute("width",squareMode?"712":"850");
+  copy.setAttribute("height",squareMode?"712":"736");
+  const mode = squareMode ? "square-"+label(Math.floor(selected/k)) : "hexagon";
+  download(new XMLSerializer().serializeToString(copy),"image/svg+xml",mode+"-k"+k+"-"+iteration+".svg");
+};
+$("json").onclick=()=>download(Tiles.json(cert),"application/json","hex-k"+k+"-"+iteration+".json");
+$("form").onsubmit=e=>{ e.preventDefault(); schedule($("k").valueAsNumber,0); };
+$("example").onchange=e=>{ if (e.target.value) schedule(Number(e.target.value),0); };
+$("shuffle").onclick=()=>schedule(k,iteration+1);
+$("reset").onclick=()=>schedule(k,0);
+$("zoomOut").onclick=()=>focusView(zoom/2);
+$("zoomIn").onclick=()=>focusView(zoom*2);
+$("zoomReset").onclick=()=>focusView(1);
+$("prev").onclick=()=>select(selected-1);
+$("next").onclick=()=>select(selected+1);
+$("hex").onclick=()=>{squareMode=false; drawMain(); selectedInfo();};
+$("square").onclick=()=>{squareMode=true; drawMain(); selectedInfo();};
+$("lang").onclick=()=>{ english=!english; labels(); display(); };
+document.querySelector(".layout").addEventListener("click", e=>{
+  const tile = e.target.closest("polygon.tile");
+  if (tile) select(Number(tile.dataset.id));
+});
+document.addEventListener("keydown",e=>{
+  if (e.target.matches("input, select") || e.altKey || e.metaKey || e.ctrlKey) return;
+  if (e.key==="ArrowLeft" || e.key==="ArrowRight") {
+    e.preventDefault();
+    select(selected + (e.key==="ArrowRight" ? 1 : -1));
+  }
+});
+labels();
+build(53,0);
+</script>
+</body>
+</html>
