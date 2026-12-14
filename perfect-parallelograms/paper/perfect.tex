@@ -1,0 +1,295 @@
+\input{style}
+\begin{document}
+\input{shared}
+\thispagestyle{first}
+{\sffamily\bfseries\small\color{teal} DISCRETE GEOMETRY\quad / \quad EQUAL AREA\hfill RESEARCH PREPRINT}
+
+\vspace{5pt}
+{\fontsize{24}{27}\selectfont\bfseries\color{ink}Perfect lattice hexagons with prescribed\\piece counts\par}
+{\color{muted}\href{\repo}{wxhbjsdfz-cell/sophie-taeuber-arp}\quad\textbar\quad \typesetdate\quad\textbar\quad AI-assisted research}
+\thinrule
+
+\itemhead{Abstract.}
+Can one cut a regular triangular-lattice hexagon into equal-area, pairwise noncongruent parallelograms? We determine the possible numbers of pieces up to finitely many exceptions. We also pack many perfect rectangle tilings on a common square so that no rectangle shape occurs twice anywhere in the collection. Two ingredients are a classification of coincidences in a strip construction and a bound on coincidences after rotation.
+
+\itemhead{Theorem 1.}
+A perfect parallelogram partition must have a multiple of three pieces. For \emph{every integer} \(k\ge51\) there is an integer \(n\) and a partition of the regular hexagon \(H_n\) into exactly \(3k\) pairwise noncongruent lattice parallelograms, each of area \(2n^2/k\) in unit triangles. One can take \(n\le\exp(O(k))\).
+
+\itemhead{Theorem 2.}
+As \(k\to\infty\), on one integer square of side \(n\le\exp(O(k))\) there exist \((1/2-o(1))k\) tilings of \(k\) equal-area rectangles each. All the rectangles across all the tilings have different unordered dimension pairs. Within the signed column construction of Section 2 the leading constant is sharp. For every prime \(k>770\) the exact maximum in this construction is \((k-55)/2\).
+
+\hexplate
+\captiontext{Figure 1.}{A perfect partition into 159 parallelograms, with \(k=53\) and \(n=372\,202\,871\,040\,000\). The three colors correspond to the three squares of Figure 2. Coordinates are in \src{data/hex-k53.json}.}
+
+\pagehead{1}{From squares to a hexagon and back}
+We use the convention of Roldán \cite{R}. The hexagon \(H_n\) has integer side length \(n\) on the unit triangular lattice. A perfect partition has at least two convex pieces, each a union of unit triangular faces. Their interiors are disjoint, the union is the board, all areas are equal and no two pieces are congruent, even allowing reflection. A perfect square tiling has the analogous conditions with axis-parallel integer rectangles.
+
+Roldán asks about existence without any restriction to parallelograms \cite[Question 10.1]{R}. A 32-piece construction is already available \cite{A113}. We study the additional restrictions on shape and count. The three-square reduction below is due to \cite[Theorem 2]{A115}. We give a proof using a lift.
+
+\itemhead{Construction.}
+In the basis \((1,0),(1/2,\sqrt3/2)\) take \(u=(1,0), v=(-1,1), w=(0,-1)\). Each cyclic pair \((a,b)\) of these three vectors has determinant 1. The images of \([0,n]^2\) under \((x,y)\mapsto xa+yb\) are three rhombi with disjoint interiors filling \(H_n\). A rectangle of dimensions \(c,d\) gives a parallelogram of area \(2cd\) in triangular faces. The acute angle is always \(60^\circ\), so congruence is precisely equality of the unordered side pair. This proves sufficiency of three square tilings with common area and globally distinct shapes.
+
+\boardplate
+\captiontext{Figure 2.}{The three squares for \(k=53\). Each has two columns. A negative count specifies the orientation in Section 2. The same affine map is applied to every rectangle of a given square.}
+
+\itemhead{Necessity.}
+Subdivide every tile edge into unit steps. Lift the steps \(u,v,w\) to the standard basis vectors of \(\mathbb Z^3\), reversing signs for opposite steps. Every face boundary lifts to a closed loop because opposite sides cancel. As the subdivided graph fills a disk, every closed walk is an integral sum of oriented face boundaries. Thus the lift of each vertex is well defined, including at T-junctions.
+
+Start at \((0,-n)\) with lift \((0,0,n)\). The positive outer boundary takes \(n\) steps each of \(u,-w,v,-u,w,-v\). Projection to each cyclic pair of coordinates traces the boundary of \([0,n]^2\) once positively, ignoring stationary steps. Tiles in the corresponding directions give positively oriented rectangles, all others have zero winding. The internal edges cancel in pairs. At any point off projected edges the number of rectangle interiors covering it is the winding number of the square, hence one inside and zero outside. Taking closures gives an exact tiling. Equal areas force the same number \(k\) in each projection, hence \(3k\) pieces. \qedsymbol
+
+\pagehead{2}{The strip construction and the common grid}
+\itemhead{Starting square.}
+Divide the integer coordinates of the 24-rectangle tiling in \cite{P} by \(N_0=4\,435\,200\) to obtain a unit square tiling \(T_{24}\). The input is reproduced in Section 10. For \(t>24\), transpose \(T_{t-1}\), multiply all horizontal distances by \((t-1)/t\) and fill the remaining width with a single vertical strip. This is the move of \cite{P}. Every rectangle of \(T_t\) has area \(1/t\). Write \(W_t,Y_t\) for its lists of widths and heights. With \(F(t)=(t-1)/t\) the recurrences are
+\[
+ W_t=\{1/t\}\uplus F(t)Y_{t-1},\qquad Y_t=\{1\}\uplus W_{t-1}.
+\]
+Here \(\uplus\) retains multiplicities. Throughout, transposition means reflection across the main diagonal.
+
+\itemhead{Columns.}
+A plan is a list of signed integers with absolute values at least 24 and sum of absolute values \(k\). For a label \(+t\), transpose \(T_t\) and scale horizontally by \(t/k\). For \(-t\), use the same scale without the transposition. Set the columns side by side. Every area is now \(1/k\). Positive labels give height lists \(W_t\), negative ones give \(Y_t\). A height \(x\) determines the dimension pair \(\{x,1/(kx)\}\). For distinct rectangles of heights \(x,y\), the entire test for congruence is
+\[
+             x=y \qquad\text{or}\qquad xy=1/k. \tag{1}
+\]
+Let \(q(k)\) be the maximum size of a family of such plans in which (1) never occurs, including between different plans. We allow both signs, every column order and both choices of side for each inserted strip. Reusing a signed label necessarily repeats a shape. We count only layouts generated from this one seed by the stated column rule.
+
+\parahead{One common integer side}
+Let \(L_k=\operatorname{lcm}(1,\ldots,k)\). All these plans and all choices of strip positions fit on the grid of side
+\[
+                    N_0\, k\, 2^k L_k^2. \tag{2}
+\]
+Indeed each dimension is a product of alternating scale factors \(F(t)F(t-2)\cdots\), with possible factors from the seed, one strip \(1/j\) and the final horizontal scale. For any odd prime power \(p^a\le k\), the numerator and denominator progressions of an alternating product contain counts of multiples of \(p^a\) differing by at most one. Their terms advance by two. The odd part of the reduced denominator therefore divides \(L_k\). Its power of two divides \(2^k\), since the denominator divides \(k!\). Positions are sums of lengths along the cuts, hence require no finer grid.
+
+For completeness \(L_{2m}/L_m\) divides \(\binom{2m}{m}\). For each prime, a new prime power in \((m,2m]\) contributes a factor to the binomial coefficient by the factorial valuation formula. Iteration at powers of two and rounding up give \(L_k\le 2^{4k}\). Thus (2) is exponential at most. For individual examples the program clears the actual denominators instead.
+
+\pagehead{3}{Three squares for every count from 51}
+The proof uses one classification, proved in Sections 4--6.
+
+\itemhead{Theorem 3 (width coincidences).}
+Each \(W_t\), \(t\ge24\), has \(t\) distinct entries. For \(24\le s<t\), the intersection \(W_s\cap W_t\) has size one for \casepairs, and is empty for every other pair. For odd \(t\ge27\), every width has nonnegative 2-adic order, and only \(1/t\) has order zero.
+
+\parahead{Proof of Theorem 1}
+Section 1 gives necessity and Section 2 gives the common grid. To obtain three disjoint shape sets, first take \(k\ge117\). Use only positive odd column labels.
+
+\itemhead{Even \(k\).}
+For \(a=27,29,31\) use one square with columns \((a+z,k-a-z)\). Take \(z=20\) for \(k=412,414\) and zero otherwise.
+
+\itemhead{Odd \(k\).}
+For \((a,b)=(27,37),(31,35),(29,39)\), use one square with columns
+\[
+ (a+z,b+z,k-a-b-2z).
+\]
+Take \(z=20\) if \(k\in\{449,451\}\) or \(781\le k\le1521\), and zero otherwise.
+
+In either parity all labels are distinct. The three final labels are consecutive odd numbers in decreasing order. Their minimum is at least 49 when unshifted, and at least 341 when shifted. The smaller fixed labels avoid the exceptional pairs, and the shift removes the four cases where 383 and 385 would occur together. Theorem 3 therefore excludes equal heights.
+
+In (1), a product of heights cannot have negative 2-adic order. This handles even \(k\). For odd \(k\) both heights in a rotated match must be reciprocals of their labels. Those labels would multiply to \(k\). A product involving a final label exceeds \(k\), since without the shift it is at least \(27(k-68)\), and with the shift at least \(27(k-108)\) for \(k\ge449\). Distinct fixed labels give a product between \(27\cdot29\) and \(39^2\) before shifting, or at least \(47\cdot49\) after shifting. The stated ranges exclude equality.
+
+\itemhead{The 66 smaller cases.}
+For \(51\le k\le116\), use \((k),(a,k-a),(b,k-b)\), with
+\smallplans
+Here is a finite rational check. Start with the seed and apply the recurrences of Section 2 through \(t=116\). For each \(k\), start an empty set and read the heights of all three plans. For each \(x\), check that \(x\) is absent, then insert both \(x\) and \(1/(kx)\). All 66 checks succeed, as reproduced by \src{checks/tests.py} using integer coordinates. This finishes the proof subject to Theorem 3. \qedsymbol
+
+\pagehead{4}{The structure of a width list}
+Set \(c=24\) for even \(t\) and \(c=25\) for odd \(t\). Put \(m=(t-c)/2\) and
+\[
+ P_j(t)=\prod_{i=0}^{j-1} F(t-2i),\qquad P_0(t)=1.
+\]
+By Section 2, \(W_t=\{1/t,F(t)\}\uplus F(t) W_{t-2}\) for \(t\ge26\). The seed and one application of the strip move give the following integer lists after clearing common denominators.
+\corerows
+The smallest entries of the unscaled lists are \(1/21,1/25\), their largest \(55/63,21/25\), respectively. In each list the maximum ratio of a smaller to a larger entry is \(384/385\). Write \(\nu_2\) for the exponent of two in a nonzero rational and \(\sigma_t=(-1)^{t+1}\). Every \(x\in W_c\) satisfies \(0\le\sigma_t\nu_2(x)\le8\).
+
+\itemhead{Three ordered parts.}
+Unrolling the two-step recurrence gives
+\[
+\begin{array}{rlll}
+ \text{I}& A_j(t)=P_j(t)/(t-2j),&0\le j<m,\\
+ \text{II}&P_m(t)W_c,\\
+ \text{III}&B_j(t)=P_j(t),&1\le j\le m.
+\end{array} \tag{3}
+\]
+The first part increases because \(A_j/A_{j+1}=F(t-2j-1)\). Its last entry is \(P_m/(c+1)\), strictly below the middle part. The third part decreases to \(P_m\), strictly above the middle. These comparisons apply when \(m>0\). All entries are distinct. For \(t\ge25\) the minimum is \(1/t\).
+
+\itemhead{Valuations.}
+Put \(V_j(t)=\sigma_t\nu_2(P_j(t))\). This is the sum of the orders of \(j\) consecutive even numbers, one per factor. In particular it increases by at least one per step. The signed order of \(A_j\) is \(V_j\) for odd \(t\), and \(V_{j+1}\) for even \(t\). This proves the order assertion in Theorem 3 and excludes coincidences across opposite parities for labels at least 25.
+
+For \(W_{24}\), entries of order zero are at least \(1/21\), so none equals \(1/t\) for odd \(t\ge27\). The denominators \(16\,128\) and \(6\,875\) are coprime, and all widths are strictly between 0 and 1. This also excludes \(W_{24}\cap W_{25}\).
+
+For use below, for \(j\ge1\),
+\[
+ \tfrac74 j-2\le V_j(t),\qquad 2j-\operatorname{pop}(j)\le V_j(t)\le2j+\log_2 t. \tag{4}
+\]
+Here \(\operatorname{pop}\) counts ones in binary. The first estimate keeps the powers 2, 4 and 8. For the second, divide the even numbers by two. Each power \(2^a\) divides between \(\lfloor j/2^a\rfloor\) and \(\lfloor j/2^a\rfloor+1\) of the remaining consecutive integers. Use \(\sum_{a\ge1}\lfloor j/2^a\rfloor=j-\operatorname{pop}(j)\).
+
+\pagehead{5}{Comparing two different labels}
+We prove Theorem 3 first for \(t\ge3100\). By parity it suffices to take \(24\le s<t\) with \(t=s+2a\). Put \(r=P_a(t)\). The list \(W_t\) contains \(rW_s\) as well as \(a\) new entries at each end. A useful bound, obtained by multiplying \((x-2)/x<F(x)^2<(x-1)/(x+1)\), is
+\[
+                 \frac{d}{t}\le P_j(t)^2\le\frac{d+1}{t+1},
+                 \qquad d=t-2j. \tag{5}
+\]
+Both inequalities are strict when \(j>0\).
+
+\itemhead{First part of \(W_t\).}
+The new \(A_j\), \(j<a\), are below \(1/s\le\min W_s\). A scaled old entry \(r A_i(s)\) is too small to reach the middle or last part of \(W_s\). To equal an earlier \(A_\ell(s)\) it would require \(r=A_\ell(s)/A_i(s)\). Each adjacent ratio on the right is \(F(s-2j-1)\), with 2-adic order of sign opposite to that of \(r\). This is impossible.
+
+\itemhead{Middle part of \(W_t\).}
+Every entry here has signed order at least \(V_{(s-c)/2}(s)+a\), while all of \(W_s\) has signed order at most \(V_{(s-c)/2}(s)+8\). Thus a match requires \(a\le8\). Then \(s\ge3084\) and
+\[
+                  1>r\ge1-a/(s+2)>384/385.
+\]
+This ratio is too large for two different core entries and too large to carry the smallest core entry down to part I. The latter boundary ratio is at most \(25/26\). Scaling down cannot reach part III.
+
+\itemhead{Last part of \(W_t\) against the first two parts of \(W_s\).}
+Any entry in the first two parts of \(W_s\) has square at most \((\max W_c)^2(c+1)/(s+1)<20/(s+1)\) by (5). Its signed order is at most
+\[
+             \nu_2(s!)-\nu_2(24!)+8\le s-15.
+\]
+Indeed the even factors used for \(V_{(s-c)/2}\) range from 26 up to at most \(s\), and \(\nu_2(24!)=22\). A match with \(B_j(t)\) would imply \(j\le4(s-13)/7\) by (4). From (5) it would also imply
+\[
+               \frac{24}{24+8(s-13)/7}\le\frac{24}{24+2j}
+               \le B_j(t)^2<\frac{20}{s+1}.
+\]
+Hence \(s<139\) and \(j\le72\). But then \(B_j(t)^2\ge1-144/3100>(55/63)^2\), a contradiction.
+
+\itemhead{Two last parts.}
+If \(B_j(t)=B_b(s)\), cancel all common factors in the two initial products of \(F\). The remaining products must both be nonempty since every factor is less than one. We obtain \(P_u(x)=P_v(y)\), with \(x=t\), \(y\ge26\) and \(x-2u\ge y\). All left arguments exceed all right arguments. The next section rules this out.
+
+\pagehead{6}{A gap between two products}
+Assume \(P_u(x)=P_v(y)\) under the conditions just obtained. Put \(\ell(z)=\log(z/(z-1))\). Since \(1/z<\ell(z)<1/(z-1)\), equality of the sums of \(\ell\) gives
+\[
+ \frac{u}{y+1}>\sum_{i=0}^{v-1}\frac1{y-2i}
+ \ge\frac{v}{y}+\frac{v(v-1)}{y^2},
+ \qquad
+ x<u(y/v+2).
+\]
+For the second bound compare the left sum with \(u/(x-2u)\) and the right with \(v/y\). Thus \(u>v+v^2/y\). Since \(V_u(x)\ge u\) and \(2v\le y-24\), equality of the signed orders in (4) gives \(u\le 2v+\log_2 y<2y\) and
+\[
+ 2(u-v)\le\operatorname{pop}(u)+\log_2 y\le2+2\log_2 y.
+\]
+For \(y<256\), we have \(u\le v+9\), so \(x<(v+9)(y/v+2)\le11y+18<3100\). For \(y\ge256\), the decreasing ratio \((1+\log_2 y)/y\le9/256\) yields
+\[
+              v/y<3/16,\qquad u/y<1/4,\qquad xv<11y^2/32. \tag{6}
+\]
+
+\itemhead{A telescoping comparison.}
+Define
+\[
+ D(z)=\log\frac{2z+1}{2z-3}
+     =2\ell(z)+\log\left(1+\frac1{z^2(2z-3)}\right).
+\]
+The ratio \(D/\ell\) is strictly decreasing for \(z>2\). Indeed \(D'/\ell'=2+6/(4z(z-1)-3)\) is decreasing, and \(D(z)/\ell(z)\) is its weighted average over \([z,\infty)\) with weight \(-\ell'\). Equality of the \(\ell\)-sums and separation of the arguments therefore imply
+\[
+ 0<\Delta=\sum_{i<v}D(y-2i)-\sum_{i<u}D(x-2i)
+ =\log\frac{1-4u/(2x+1)}{1-4v/(2y+1)}
+ <\frac{v}{Z^2(2Z-3)},\quad Z=y-2v+2.
+\]
+The upper bound drops the left-product corrections and uses \(\log(1+r)\le r\). Both fractions inside the logarithmic ratio lie in \((0,1)\). Their difference is at most \(\Delta\). Consequently, since \(Z>5y/8\ge160\), the integer
+\[
+ 0<v(2x+1)-u(2y+1)
+ \le\frac{(2x+1)(2y+1)}4\Delta
+ <\frac{3xyv}{5 Z^3}<\frac35\cdot\frac{11}{32}\left(\frac85\right)^3<1
+\]
+by (6), which is impossible.
+
+\itemhead{Finite end of the proof.}
+For \(24\le t<3100\), the recurrence modulo \(2^{61}-1\) gives exactly five repeated residues among \(4\,803\,174\) widths, with the pairs stated in Theorem 3. Section 9 gives the full procedure and the rational equalities. This finishes Theorem 3. \qedsymbol
+
+\pagehead{7}{When can rotation produce a match?}
+We prove a sparsity statement for the second test in (1). Fix \(0<\epsilon<1/2\) and restrict both labels to
+\[
+                      \epsilon k\le s\le t\le(1-\epsilon)k .
+\]
+\itemhead{Lemma.}
+As \(k\to\infty\), the number of possible larger labels \(t\) such that \(X Y=1/k\) for some \(X\in W_t, Y\in W_s\) is at most \(k^{o(1)}\). The implied bounds may depend on \(\epsilon\).
+
+\itemhead{Step 1.}
+Use (3) to write
+\[
+ X=P_j(t)\alpha,\quad Y=P_b(s)\beta,\quad
+ d=t-2j,\quad e=s-2b,\quad g=t-s.
+\]
+Here \(\alpha\) is \(1/d\), a core entry for \(d=c\), or 1, and similarly for \(\beta\). By (4) the signed orders of \(X,Y\) are \(2j+O(\log k),2b+O(\log k)\). Since \(\nu_2(1/k)=O(\log k)\), equal parities force \(j+b=O(\log k)\), while opposite parities force \(|j-b|=O(\log k)\).
+
+In fact \(\min(j,b)\gg_\epsilon k\). Otherwise along a subsequence both indices are \(o(k)\). By (5) the two products tend to 1, and no core is possible. With two first-part entries \(kXY\) tends to zero, and with two last-part entries it tends to infinity. With one of each, it is \((1+o(1))k/t\) or \((1+o(1))k/s\), bounded away from 1. This proves the claim, so the parities are opposite and \(g\ge1\).
+
+\itemhead{Step 2.}
+We have \(g=o(k)\). Otherwise pass to a subsequence with \(g\gg k\). The interval
+\[
+                    (\max(s,d,t/2),\,t]
+\]
+has length \(\gg_\epsilon k\). By the prime number theorem \cite{N} it contains many primes. Each occurs once in the alternating product \(P_j(t)\), and its double exceeds \(t\). It cannot occur in \(Y\), the residual factor \(1/d\), or any fixed core entry. Thus \(XY=1/k\) would require every such prime to divide \(k\), impossible for even two of them when \(k\) is large.
+
+\itemhead{Step 3.}
+Put \(M=\max(d,e)\). Then \(M=O_\epsilon(g+\log k)\). Indeed \(|d-e|\le g+O(\log k)\). If the bound failed, a subsequence would have \(d/e\to1\) and \(d,e\to\infty\). By (5),
+\[
+             P_j(t)P_b(s)=(1+o(1))\sqrt{de/(ts)}.
+\]
+With two factors \(1/d,1/e\) or with neither, \(kXY\) tends to zero or infinity respectively. With just one, it is \((1+o(1))k/\sqrt{ts}\), again bounded away from 1. In particular \(M=o(k)\). This will let us cancel almost the entire alternating product.
+
+\itemhead{Why the parity matters.}
+When \(t\) is odd, the odd integers in \((d,t]\) are the denominators of \(P_j(t)\) and the even integers are its numerators. An even label reverses those roles. The parity conclusion of Step 1 is what allows complete cancellation in the overlap, even for highly composite labels.
+
+\pagehead{8}{Cancellation and the number of tilings}
+\itemhead{Step 4.}
+We have \(M=o(k)\), so \(d,e<s\) eventually. The factors in \(P_j(t)\) use all the integers in \((d,t]\), alternating between numerator and denominator. Those of \(P_b(s)\) use \((e,s]\) with opposite parity. The entire overlap cancels. What remains outside the top interval \((s,t]\) consists of numbers at most \(M\) and the two residual factors.
+
+Write \(Q=(s+1)\cdots t\). Every prime \(p>\max(g,M,25)\) dividing \(Q\) occurs in only one of its \(g\) terms. It cannot divide any residual term. Hence its full contribution \(p^{\nu_p(Q)}\) divides \(k\), since \(XY=1/k\).
+
+We claim \(g=O_\epsilon(\log k)\). Otherwise take a subsequence with \(g/\log k\to\infty\), so \(\max(g,M,25)\le C_\epsilon g\). A prime \(p\le C_\epsilon g\) occurs in \(Q\) to order at most \(\nu_p(g!)+\lfloor\log_p k\rfloor\) by counting multiples of each prime power. Thus
+\[
+ g\log(\epsilon k)\le\log Q
+ \le\log(g!)+\pi(C_\epsilon g)\log k+\log k
+ \le g\log g+O_\epsilon(g\log k/\log g)+\log k.
+\]
+This is impossible. Both \(\log g\) and \(\log(k/g)\) tend to infinity, and \(\log k/\log g=1+\log(k/g)/\log g=o(\log(k/g))\). Also \(\log k=o(g)\).
+
+\itemhead{Step 5.}
+Every prime of \(t\), a factor of \(Q\), is now either at most \(C'_\epsilon\log k\) or divides \(k\). Call this prime set \(S\). There are \(O_\epsilon(\log k)\) such primes. For any fixed \(0<\eta<1\) the number of possible \(t\le k\) is at most
+\[
+ k^\eta\prod_{p\in S}(1-p^{-\eta})^{-1}
+ \le k^\eta\exp\!\left(O_{\epsilon,\eta}((\log k)^{1-\eta})\right).
+\]
+Indeed weight each eligible integer by \((k/t)^\eta\ge1\) and sum the geometric series. The logarithm of the product is \(O_\eta(\sum_{p\in S}p^{-\eta})\), bounded using consecutive integers starting at 2. Since \(\eta\) is arbitrary, the lemma follows. \qedsymbol
+
+\parahead{Proof of Theorem 2}
+Use every pair \((t,k-t)\) with \(\epsilon k\le t<k/2\) as a two-column square. All labels are distinct. Eventually all exceed 385, so Theorem 3 excludes equal heights. Remove the square containing each larger label of a rotated match. The lemma costs at most \(k^{o(1)}\) squares. At least \((1/2-\epsilon)k-O(1)-k^{o(1)}\) remain. This holds for every fixed \(\epsilon>0\). Formula (2) gives the grid.
+
+\itemhead{Upper bound with both signs.}
+Take \(k>770\). At most one plan can consist of a single column or contain a negative label \(-t\) with \(t\ge25\). Each such plan contains the same shape \(\{1,1/k\}\). Every other plan needs a label of magnitude strictly below \(k/2\), since two copies of \(+k/2\) are forbidden. There are \(L=\lfloor(k-1)/2\rfloor-23\) small positive labels. The five disjoint pairs of Theorem 3 force five omissions. The extra possibility \(-24\) conflicts with \(+25\) at height \(96/275\), and 25 is in none of the five pairs. Therefore \(q(k)\le L-5+1\).
+
+\itemhead{Prime case.}
+Take all positive complementary pairs with smaller label at least 24 and omit one pair for each conflict in Theorem 3. For prime \(k>770\), all denominators from labels below \(k\) are prime to \(k\), excluding rotated matches. Add the single column \(k\). Its heights are \(1/k\) and \(1/(kx)\) for \(x\in W_{k-1}\). A rotated match would require height 1 or a member of \(W_{k-1}\), both absent by Section 4 and Theorem 3. This attains \(L-4=(k-55)/2\). \qedsymbol
+
+\pagehead{9}{Finite checks and consequences}
+\itemhead{The five intersections.}
+Work modulo \(q=2^{61}-1\). For each parity separately start with the appropriate core list of Section 4 and an empty dictionary. Record the initial list at 24 or 25. On each subsequent label \(t=c+2,c+4,\ldots<3100\), form
+\[
+        z=t^{-1}\bmod q,\qquad R=(t-1)z\bmod q,\qquad
+        W\gets [z,R]\mathbin{+\!\!+}[R x\bmod q:x\in W],
+\]
+where \(+\!\!+\) concatenates lists. For every recorded entry report a hit if the residue has occurred before, then store its current label. All required inverses exist and are computed explicitly. Equality over the rationals implies equality of these residues, so a negative test is conclusive. The five hits in \src{checks/intersections.py} have larger label \(s+2\). The following integer pairs refer to the two printed core lists.
+\exceptions
+In each column \(a/b=(s+1)/(s+2)\). Multiplying the corresponding core entries by their common prefix \(P_{(s-c)/2}(s)\) proves the rational coincidence in \(W_s,W_{s+2}\). This also verifies that every reported hit represents a true equality.
+
+\itemhead{Concrete families.}
+The program \src{code/family.py} processes all complementary pairs with smaller label at least 24 and the single column \(k\). It drops a plan if a height is already present among previous heights or widths, using the same modulus. Retaining residues even from discarded plans may reduce the count. The following lower bounds have an independent outside-in check modulo \(2^{89}-1\) in \src{checks/families.py}.
+\groupcounts
+Grouping the squares of Theorem 2 into disjoint triples gives \((1/6-o(1))k\) hexagons with no repeated piece shape across the whole family. Taking \emph{all} triples instead gives at least \((1/48-o(1))k^3\) different sets of shapes since each square contributes a disjoint, nonempty set.
+
+\itemhead{Many placements of the same shapes.}
+For \(k\ge117\) the plans of Section 3 have \(C\le9\) columns in total. At every strip insertion, choose either side of the current rectangle. These \(3k-24C\) independent choices leave the dimensions and grid unchanged. Two choices that differ give distinct partitions. Within a differing column, the outermost differing strip moves in an otherwise identical frame and its shape occurs only once. Division by the twelve possible board symmetries gives at least \(2^{3k-216}/12\) inequivalent partitions on one side. These choices are implemented by the \texttt{--flips} option.
+
+\pagehead{10}{Reproduction and sources}
+\itemhead{The seed.}
+The following is the integer square of side \(4\,435\,200\) from \cite{P}, also in \src{data/seed24.csv}. Each quadruple gives the lower left corner, width and height. Every rectangle lies inside, every product \(wh=N_0^2/24\), and for each pair at least one coordinate interval has disjoint interior. The area sum therefore proves coverage. The source license is included at \src{data/SEED-LICENSE.txt}.
+\seedtable
+
+\itemhead{Reproduction.}
+In the \href{\dir}{project directory}, \texttt{make check} uses only Python's standard library. The examples are generated from \src{code/construct.py}. For \(51\le k\le116\) the program uses an alternative table of signed plans, obtained by a search for a small common grid. Both these and the printed plans are checked in exact coordinates. The recurrence in \src{checks/finite.py} also checks every program plan for \(51\le k<1600\), covering \(3\,833\,775\) rectangles.
+
+The independent verifier \src{checks/check.py} uses integer rectangle sweeps and checks every pair of projected polygons in both 153- and 159-piece examples. The command \texttt{make lean} checks \src{checks/Examples.lean} with the Lean 4 kernel. Its nine declarations cover the seed, the six example squares and the two global shape comparisons. The geometry, the general proofs and the other finite computations are outside this formal check.
+
+\itemhead{Scope.}
+The side \(n\) depends on \(k\). We do not establish a least feasible count, a least side, or a uniform defect bound on all sides. This AI-assisted preprint was prepared with OpenAI Codex. It has not been peer-reviewed. No priority claim is made.
+
+\references
+\end{document}

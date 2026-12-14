@@ -1,0 +1,55 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=25mm,bottom=24mm,left=24mm,right=24mm,headheight=15pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amsthm,unicode-math}
+\usepackage{graphicx,booktabs,array,xcolor,fancyhdr,hyperref}
+\newif\ifzh
+\ifdefined\Chinese
+\zhtrue
+\AtBeginDocument{\renewcommand{\refname}{参考文献}}
+\usepackage{xeCJK}
+\setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf]
+\setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]
+\else
+\zhfalse
+\fi
+\setmainfont{STIXTwoText-Regular.otf}[BoldFont=STIXTwoText-Bold.otf,ItalicFont=STIXTwoText-Italic.otf,BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\setmathfont{STIXTwoMath-Regular.otf}
+\setsansfont{lmsans10-regular.otf}[BoldFont=lmsans10-bold.otf,ItalicFont=lmsans10-oblique.otf]
+\setmonofont{lmmono10-regular.otf}
+\definecolor{ink}{HTML}{142F42}
+\definecolor{teal}{HTML}{006665}
+\definecolor{light}{HTML}{B0C7C7}
+\definecolor{muted}{HTML}{4B626D}
+\hypersetup{colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal,
+  pdfauthor={wxhbjsdfz-cell / mathematics preprint},pdftitle={Perfect lattice hexagons with prescribed piece counts}}
+\newcommand{\repo}{https://github.com/wxhbjsdfz-cell/sophie-taeuber-arp}
+\newcommand{\dir}{https://github.com/wxhbjsdfz-cell/sophie-taeuber-arp/tree/main/perfect-parallelograms}
+\newcommand{\src}[1]{\href{\repo/blob/main/perfect-parallelograms/#1}{\texttt{\detokenize{#1}}}}
+\newcommand{\labeltext}[1]{{\sffamily\bfseries\color{teal}#1}}
+\newcommand{\itemhead}[1]{\par\addvspace{5pt}\noindent{\bfseries\color{ink}#1}\quad}
+\newcommand{\parahead}[1]{\par\addvspace{7pt}\noindent{\large\bfseries\color{ink}#1}\par\nobreak\vspace{-1pt}}
+\newcommand{\pagehead}[2]{\clearpage\phantomsection\addcontentsline{toc}{section}{#1. #2}%
+  {\color{teal}\sffamily\bfseries\large #1}\hspace{9pt}%
+  {\color{ink}\bfseries\LARGE #2}\par\nobreak\vspace{4pt}}
+\newcommand{\captiontext}[2]{\par\begingroup\small\color{muted}\noindent\labeltext{#1}\enspace #2\par\endgroup}
+\newcommand{\thinrule}{\par\noindent{\color{light}\rule{\linewidth}{0.6pt}}\par}
+\newcommand{\smalllink}[2]{\href{#1}{\texttt{#2}}}
+\newcommand{\typesetdate}{\ifzh 2026 年 12 月\else December 2026\fi}
+\fancypagestyle{main}{
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\color{muted}SOPHIE TAEUBER-ARP\enspace /\enspace \ifzh 等面积分割\else PERFECT PARTITIONS\fi}
+\fancyhead[R]{\sffamily\footnotesize\color{teal}\ifzh 平行四边形\else PARALLELOGRAMS\fi}
+\fancyfoot[L]{\sffamily\footnotesize\color{muted}\ifzh 数学预印本\else MATHEMATICS PREPRINT\fi\quad\textbar\quad\typesetdate}
+\fancyfoot[R]{\sffamily\small\bfseries\color{ink}\thepage}
+\renewcommand{\headrulewidth}{.35pt}}
+\pagestyle{main}
+\fancypagestyle{first}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus .5pt}
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\setlength{\emergencystretch}{1.5em}
+\ifzh\linespread{1.20}\else\linespread{1.055}\fi
+\raggedbottom

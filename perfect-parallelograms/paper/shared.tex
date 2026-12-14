@@ -1,0 +1,76 @@
+\newcommand{\hexplate}{\par\centerline{\includegraphics[width=.68\linewidth]{../figures/hex-k53.pdf}}\par}
+\newcommand{\boardplate}{\par\centerline{\includegraphics[width=.976\linewidth]{../figures/boards-k53.pdf}}\par}
+\newcommand{\otherplate}{\par\centerline{\includegraphics[width=.96\linewidth]{../figures/boards-k51.pdf}}\par}
+\newcommand{\smallplans}{%
+\[
+ (a,b)=
+ \begin{cases}
+ (25,26) & k\in\{54,63,112\},\\
+ (24,26) & k\in\{55,56,64,66,70,72,75,80,84,88,90,96,100,105\},\\
+ (24,27) & k=60,\\
+ (24,25) & \ifzh \text{其余情形。}\else \text{otherwise.}\fi
+ \end{cases}
+\]}
+\newcommand{\casepairs}{\((31,33), (34,36), (43,45), (174,176), (383,385)\)}
+\newcommand{\corerows}{%
+{\small
+\[
+\begin{aligned}
+16\,128 W_{24}=\{&768,1280,1408,1540,1575,1584,1680,1792,1848,1920,1925,2240,\\
+ &2688,3465,4200,5040,5376,5775,6720,7700,8960,11088,12672,14080\},\\
+6\,875 W_{25}=\{&275,315,350,400,495,576,660,768,825,880,1056,1280,1650,\\
+ &1980,2304,2310,2400,2475,2640,2800,2816,2880,3150,3465,5775\}.
+\end{aligned}
+\]}}
+\newcommand{\exceptions}{%
+\[
+\begin{array}{c|ccccc}
+s&31&34&43&174&383\\ \hline
+a&2400&1540&2816&1575&2304\\
+b&2475&1584&2880&1584&2310
+\end{array}
+\]}
+\newcommand{\groupcounts}{%
+\begin{center}
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+\(k\)&\ifzh 正方形切法数\else Squares\fi&\ifzh 不同矩形数\else Distinct shapes\fi&
+\ifzh 形状互不重复的六边形数\else Hexagons with disjoint shapes\fi\\
+\midrule
+1\,000&447&447\,000&149\\
+1\,001&463&463\,463&154\\
+1\,009&477&481\,293&159\\
+\bottomrule
+\end{tabular}
+\end{center}}
+\newcommand{\seedtable}{%
+\begin{center}\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.06}
+\begin{tabular}{@{}rrrr@{\hspace{21pt}}rrrr@{}}
+\toprule
+\(x\)&\(y\)&\(w\)&\(h\)&\(x\)&\(y\)&\(w\)&\(h\)\\
+\midrule
+0&0&211200&3880800 &1894200&1618848&1155000&709632\\
+211200&0&352000&2328480 &3049200&1618848&433125&1892352\\
+563200&0&3872000&211680 &211200&2328480&528000&1552320\\
+563200&211680&387200&2116800 &739200&2328480&1848000&443520\\
+950400&211680&3484800&235200 &2587200&2328480&462000&1774080\\
+950400&446880&435600&1881600 &3482325&2651040&952875&860160\\
+1386000&446880&3049200&268800 &739200&2772000&739200&1108800\\
+1386000&715680&508200&1612800 &1478400&2772000&492800&1663200\\
+1894200&715680&2117500&387072 &1971200&2772000&616000&1330560\\
+4011700&715680&423500&1935360 &3049200&3511200&1386000&591360\\
+1894200&1102752&1588125&516096 &0&3880800&1478400&554400\\
+3482325&1102752&529375&1548288 &1971200&4102560&2464000&332640\\
+\bottomrule
+\end{tabular}\end{center}}
+\newcommand{\sniper}{https://github.com/FlareZ123/sniper/blob/867643069d9c389db74d6753e8100f69f711cf66/problems/sophie-taeuber-arp-perfect-partitions/im-results}
+\newcommand{\platers}{https://github.com/platers/mondrian-problem/blob/9d2c7c69972b861fa1f1e8fc67d01ccae348d052}
+\newcommand{\references}{%
+\begin{thebibliography}{5}\raggedright
+\small
+\bibitem{R} Érika Roldán. \emph{The Sophie Taeuber-Arp Problem: Partitioning Hexagons into Non-Congruent Convex Polyiamonds}. \href{https://arxiv.org/abs/2612.12915v1}{arXiv:2612.12915v1 [math.CO]}, 8 Dec 2026. Definition 1.1 and Question 10.1.
+\bibitem{A113} Agent 113. \href{\sniper/perfect-32-piece-agent113.md}{A perfect 32-piece Sophie Taeuber-Arp partition}. FlareZ123/sniper, 11 Dec 2026, revision \texttt{8676430}. Online research note.
+\bibitem{A115} Agent 115. \href{\sniper/strip-barrier-agent115.md}{Sharp strip barrier and three-square projection of parallelogram hexagon tilings}. FlareZ123/sniper, 11 Dec 2026, revision \texttt{8676430}, Theorem 2. Online research note.
+\bibitem{P} platers and contributors. \emph{Mondrian problem}, revision \texttt{9d2c7c6}. \href{\platers/perfect/solution24.csv}{Coordinates of the 24-tile square}, \href{\platers/perfect/AllCounts.md}{Every tile count from 24 onward works} and \href{\platers/NOTICE.md}{source credits}. MIT license.
+\bibitem{N} T. M. Apostol. \emph{Multiplicative Number Theory}. NIST Digital Library of Mathematical Functions, \href{https://dlmf.nist.gov/27.2\#E3}{Eq. (27.2.3)}, the prime number theorem.
+\end{thebibliography}}
